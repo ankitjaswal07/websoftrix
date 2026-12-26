@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "ink", "color": "#0f172a", "name": "Ink" },
+        { "slug": "primary", "color": "#4338ca", "name": "Primary" },
+        { "slug": "secondary", "color": "#0066d6", "name": "Secondary" },
+        { "slug": "canvas", "color": "#f7f9fd", "name": "Canvas" },
+        { "slug": "surface", "color": "#ffffff", "name": "Surface" }
+      ],
+      "custom": true
+    },
+    "typography": {
+      "fontFamilies": [
+        { "slug": "jakarta", "name": "Plus Jakarta Sans", "fontFamily": "'Plus Jakarta Sans', sans-serif" },
+        { "slug": "inter", "name": "Inter", "fontFamily": "Inter, sans-serif" },
+        { "slug": "mono", "name": "JetBrains Mono", "fontFamily": "'JetBrains Mono', monospace" }
+      ],
+      "custom": true
+    },
+    "spacing": { "customSpacing": true, "blockGap": true },
+    "layout": { "contentSize": "1280px", "wideSize": "1600px" },
+    "custom": { "websoftrix": { "radius": "8px", "sectionSpace": "96px" } }
+  },
+  "styles": {
+    "color": { "background": "#f7f9fd", "text": "#0f172a" },
+    "typography": { "fontFamily": "Inter, sans-serif", "lineHeight": "1.7" },
+    "spacing": { "blockGap": "1.5rem" }
+  }
+}

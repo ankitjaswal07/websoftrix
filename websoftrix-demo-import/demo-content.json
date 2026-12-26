@@ -1,0 +1,3455 @@
+{
+  "package_version": "1.0.0",
+  "source": "websoftrix website.zip",
+  "notice": "Source-supplied case studies and testimonials are unverified demo material. Review or replace them before using them as real client proof.",
+  "counts": {
+    "categories": 10,
+    "services": 26,
+    "projects": 6,
+    "posts": 6,
+    "testimonials": 6,
+    "pages": 7
+  },
+  "post_categories": [
+    "Web Engineering",
+    "E-commerce",
+    "SEO & AI Search",
+    "Digital Marketing",
+    "Security & Ops"
+  ],
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Home",
+      "template": "front-page.php",
+      "content": "<p>Websoftrix digital agency homepage. This page is populated by the front-page template and editable theme settings.</p>"
+    },
+    {
+      "slug": "about",
+      "title": "About Websoftrix",
+      "template": "page-about.php",
+      "content": "<p>Websoftrix is a full-stack digital agency built for clarity and measurable growth. We unify custom web engineering, e-commerce systems, technical SEO, AI search readiness (AEO/GEO), paid media, conversion copy, branding, and security under one accountable roof.</p><p>Our portfolio spans 10 structured pillars and 26 dedicated service pages, reinforced by a live Diagnostic Lab, an interactive Solution Architect, and a WordPress Operations Console.</p>"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact & Enquiries",
+      "template": "page-contact.php",
+      "content": "<p>Share your business goals, target timeline, or attach a Solution Architect blueprint. We will map the technical solution and define the next steps.</p>"
+    },
+    {
+      "slug": "lab",
+      "title": "Diagnostic Lab",
+      "template": "page-lab.php",
+      "content": "<p>Inspect a public website's HTTP response, metadata, structured data and security headers. Results are based on a live server-side inspection and are not a substitute for a full Core Web Vitals field report.</p>"
+    },
+    {
+      "slug": "architect",
+      "title": "Solution Architect",
+      "template": "page-architect.php",
+      "content": "<p>Configure a connected digital ecosystem and attach the selected modules to a project enquiry.</p>"
+    },
+    {
+      "slug": "insights",
+      "title": "Insights & Guides",
+      "template": "home.php",
+      "content": "<p>Practical, engineering-led writing on web performance, e-commerce architecture, technical SEO, AI search readiness, paid media and website security.</p>"
+    },
+    {
+      "slug": "admin",
+      "title": "Operations Console",
+      "template": "page-operations.php",
+      "content": "<p>The Operations Console is restricted to WordPress administrators. Use the secure link below to manage content, enquiries, scans and agent settings.</p>"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "web-design-development",
+      "number": "01",
+      "title": "Website Design & Development",
+      "short": "Web Design & Development",
+      "tagline": "Custom websites engineered to convert visitors into customers.",
+      "description": "From bespoke marketing sites to complex web applications, we design and build fast, accessible, conversion-focused websites. Every build is crafted around your buyers — not around a template.",
+      "audience": "Businesses that need a website which finally reflects their value and turns traffic into enquiries, bookings and sales.",
+      "icon": "MonitorSmartphone",
+      "accent": "bg-violet-600",
+      "accentText": "text-violet-600",
+      "image": "assets/images/categories/web-design-development.png",
+      "imageAlt": "Original abstract Websoftrix artwork for Web Design & Development",
+      "capabilities": [
+        "Custom Website Design",
+        "Website Redesign & Modernization",
+        "UI/UX Design",
+        "Responsive Website Development",
+        "WordPress Website Design & Development",
+        "Custom WordPress Theme Development",
+        "WordPress Plugin Development",
+        "Elementor Website Design",
+        "Shopify Website Design & Development",
+        "WooCommerce Development",
+        "Wix Website Design",
+        "Web Application Development",
+        "Landing Page Design",
+        "Website Migration & Replatforming",
+        "Website Maintenance & Support"
+      ],
+      "featured": [
+        "custom-website-design",
+        "wordpress-development",
+        "ui-ux-design",
+        "landing-page-design"
+      ],
+      "metaTitle": "Website Design & Development Services | Websoftrix",
+      "metaDescription": "Custom website design, WordPress development, UI/UX and landing pages. Fast, accessible websites built to convert. Explore Websoftrix web services.",
+      "demo_key": "category:web-design-development",
+      "source_image": "https://images.pexels.com/photos/6476257/pexels-photo-6476257.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "ecommerce-solutions",
+      "number": "02",
+      "title": "E-commerce Solutions",
+      "short": "E-commerce",
+      "tagline": "Online stores that make buying effortless — and repeat purchase inevitable.",
+      "description": "We build high-performing Shopify and WooCommerce stores with frictionless checkout, optimised product pages and integrations that scale with your catalogue.",
+      "audience": "Retailers, D2C brands and wholesalers who need a store that sells as well as it looks.",
+      "icon": "ShoppingBag",
+      "accent": "bg-emerald-600",
+      "accentText": "text-emerald-600",
+      "image": "assets/images/categories/ecommerce-solutions.png",
+      "imageAlt": "Original abstract Websoftrix artwork for E-commerce",
+      "capabilities": [
+        "E-commerce Website Development",
+        "Shopify Store Development",
+        "WooCommerce Store Development",
+        "E-commerce UI/UX Optimization",
+        "Product Page Design & Optimization",
+        "E-commerce Conversion Rate Optimization",
+        "Payment Gateway Integration",
+        "Product Catalog & Inventory Integration",
+        "Custom E-commerce Functionality",
+        "E-commerce Performance Optimization"
+      ],
+      "featured": [
+        "ecommerce-website-development",
+        "shopify-development",
+        "woocommerce-development",
+        "ecommerce-cro"
+      ],
+      "metaTitle": "E-commerce Website Development Services | Websoftrix",
+      "metaDescription": "Shopify & WooCommerce store development, product page optimisation and e-commerce CRO. Stores designed to convert browsers into buyers.",
+      "demo_key": "category:ecommerce-solutions",
+      "source_image": "https://images.pexels.com/photos/34577/pexels-photo-34577.jpg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "seo-services",
+      "number": "03",
+      "title": "Search Engine Optimization",
+      "short": "SEO",
+      "tagline": "Organic growth built on technical excellence and content that earns rankings.",
+      "description": "SEO that compounds. We fix the technical foundations, map search intent, and build content systems that grow qualified traffic month after month.",
+      "audience": "Businesses that want to be found by customers who are already searching — without paying for every click.",
+      "icon": "Search",
+      "accent": "bg-amber-500",
+      "accentText": "text-amber-600",
+      "image": "assets/images/categories/seo-services.png",
+      "imageAlt": "Original abstract Websoftrix artwork for SEO",
+      "capabilities": [
+        "Comprehensive SEO Services",
+        "Technical SEO Audits",
+        "On-Page SEO",
+        "Off-Page SEO & Link Acquisition",
+        "Local SEO",
+        "E-commerce SEO",
+        "Enterprise SEO",
+        "Keyword Research & Search Intent Mapping",
+        "SEO Content Strategy",
+        "Website Migration SEO",
+        "Schema Markup & Structured Data",
+        "Google Search Console & Analytics Setup",
+        "Core Web Vitals Optimization",
+        "SEO Reporting & Performance Monitoring"
+      ],
+      "featured": [
+        "comprehensive-seo",
+        "technical-seo-audit",
+        "local-seo",
+        "ecommerce-seo"
+      ],
+      "metaTitle": "SEO Services | Technical, Local & E-commerce SEO | Websoftrix",
+      "metaDescription": "Technical SEO audits, local SEO, e-commerce SEO and content strategy. Sustainable organic growth from Websoftrix SEO specialists.",
+      "demo_key": "category:seo-services",
+      "source_image": "https://images.pexels.com/photos/3194521/pexels-photo-3194521.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "ai-search-optimization",
+      "number": "04",
+      "title": "AI Search & Answer Engine Optimization",
+      "short": "AI Search · AEO · GEO",
+      "tagline": "Be the answer when customers ask AI — not just when they search Google.",
+      "description": "Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) prepare your brand for AI-assisted search. We structure your content, entities and authority so AI systems can understand, trust and cite you. AEO/GEO complements traditional SEO — it does not guarantee AI citations or rankings.",
+      "audience": "Brands that want visibility across Google, AI Overviews, ChatGPT, Perplexity and other answer engines.",
+      "icon": "Sparkles",
+      "accent": "bg-fuchsia-600",
+      "accentText": "text-fuchsia-600",
+      "image": "assets/images/categories/ai-search-optimization.png",
+      "imageAlt": "Original abstract Websoftrix artwork for AI Search · AEO · GEO",
+      "capabilities": [
+        "Answer Engine Optimization (AEO)",
+        "Generative Engine Optimization (GEO)",
+        "AI Search Visibility Strategy",
+        "Entity-Based SEO",
+        "Structured Data & Entity Optimization",
+        "FAQ & Conversational Search Optimization",
+        "Content Optimization for AI-Assisted Search",
+        "Brand Visibility Analysis Across AI Search Experiences"
+      ],
+      "featured": [
+        "aeo-geo"
+      ],
+      "metaTitle": "AI Search Optimization, AEO & GEO Services | Websoftrix",
+      "metaDescription": "AEO & GEO services that prepare your brand for AI-assisted search. Entity SEO, structured data and conversational content — complementing traditional SEO.",
+      "demo_key": "category:ai-search-optimization",
+      "source_image": "https://images.pexels.com/photos/6476263/pexels-photo-6476263.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "digital-marketing",
+      "number": "05",
+      "title": "Digital Marketing & Paid Advertising",
+      "short": "Digital Marketing",
+      "tagline": "Paid campaigns measured by revenue, not vanity metrics.",
+      "description": "Google Ads, Meta Ads and full-funnel PPC managed with rigorous tracking. Every pound is accountable to pipeline, enquiries and sales.",
+      "audience": "Businesses ready to accelerate demand with paid media that proves its return.",
+      "icon": "Target",
+      "accent": "bg-sky-600",
+      "accentText": "text-sky-600",
+      "image": "assets/images/categories/digital-marketing.png",
+      "imageAlt": "Original abstract Websoftrix artwork for Digital Marketing",
+      "capabilities": [
+        "Google Ads Management",
+        "Search Advertising",
+        "Display Advertising",
+        "Remarketing Campaigns",
+        "Meta Ads Management",
+        "Facebook & Instagram Advertising",
+        "PPC Campaign Strategy",
+        "Landing Page Conversion Optimization",
+        "Campaign Tracking & Analytics",
+        "Lead Generation Campaigns",
+        "Marketing Funnel Optimization"
+      ],
+      "featured": [
+        "google-ads",
+        "meta-ads",
+        "ppc-lead-generation"
+      ],
+      "metaTitle": "Digital Marketing & PPC Services | Google Ads & Meta Ads | Websoftrix",
+      "metaDescription": "Google Ads, Meta Ads, remarketing and lead generation campaigns with full-funnel tracking. Paid media managed for measurable return.",
+      "demo_key": "category:digital-marketing",
+      "source_image": "https://images.pexels.com/photos/8128192/pexels-photo-8128192.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "content-marketing",
+      "number": "06",
+      "title": "Content Marketing & Copywriting",
+      "short": "Content & Copywriting",
+      "tagline": "Words that rank, resonate and convert — in that order.",
+      "description": "SEO content, conversion copy and editorial systems written by specialists who understand both search engines and human psychology.",
+      "audience": "Businesses whose website says too little, too generically — or nothing at all.",
+      "icon": "PenLine",
+      "accent": "bg-rose-600",
+      "accentText": "text-rose-600",
+      "image": "assets/images/categories/content-marketing.png",
+      "imageAlt": "Original abstract Websoftrix artwork for Content & Copywriting",
+      "capabilities": [
+        "Website Content Writing",
+        "SEO Blog Writing",
+        "Content Marketing Strategy",
+        "Service Page Copywriting",
+        "Landing Page Copywriting",
+        "Product Description Writing",
+        "Conversion-Focused Website Copy",
+        "Content Audits & Content Refreshes",
+        "Content Planning & Editorial Calendars",
+        "FAQ & Knowledge Base Development"
+      ],
+      "featured": [
+        "seo-content-writing",
+        "conversion-copywriting"
+      ],
+      "metaTitle": "Content Marketing & Copywriting Services | Websoftrix",
+      "metaDescription": "SEO blog writing, conversion copywriting and content strategy. Website copy that ranks in search and converts visitors into enquiries.",
+      "demo_key": "category:content-marketing",
+      "source_image": "https://images.pexels.com/photos/3194518/pexels-photo-3194518.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "branding-design",
+      "number": "07",
+      "title": "Branding & Creative Design",
+      "short": "Branding & Design",
+      "tagline": "Identities that make you unmistakable — and unforgettable.",
+      "description": "Brand identity, logo design and creative systems that give your business a consistent, premium presence across every touchpoint.",
+      "audience": "Founders and marketing teams who need to look as credible as they actually are.",
+      "icon": "Palette",
+      "accent": "bg-orange-500",
+      "accentText": "text-orange-600",
+      "image": "assets/images/categories/branding-design.png",
+      "imageAlt": "Original abstract Websoftrix artwork for Branding & Design",
+      "capabilities": [
+        "Brand Identity Design",
+        "Logo Design",
+        "Brand Guidelines",
+        "Website Visual Identity",
+        "Graphic Design",
+        "Social Media Creative Design",
+        "Advertising Banner Design",
+        "Infographic Design",
+        "Presentation Design",
+        "Marketing Collateral",
+        "Digital Campaign Creative",
+        "Website Illustration & Icon Design"
+      ],
+      "featured": [
+        "brand-identity",
+        "logo-design"
+      ],
+      "metaTitle": "Branding & Creative Design Services | Websoftrix",
+      "metaDescription": "Brand identity design, logo design, brand guidelines and campaign creative. A distinctive visual identity across web and marketing.",
+      "demo_key": "category:branding-design",
+      "source_image": "https://images.pexels.com/photos/7212946/pexels-photo-7212946.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "social-media-marketing",
+      "number": "08",
+      "title": "Social Media Marketing",
+      "short": "Social Media",
+      "tagline": "Consistent presence, engaged audiences, measurable growth.",
+      "description": "Strategy, content systems and paid social that turn followers into a community — and a community into customers.",
+      "audience": "Brands that post inconsistently, grow slowly, or can't prove social media drives any business value.",
+      "icon": "Share2",
+      "accent": "bg-teal-600",
+      "accentText": "text-teal-600",
+      "image": "assets/images/categories/social-media-marketing.png",
+      "imageAlt": "Original abstract Websoftrix artwork for Social Media",
+      "capabilities": [
+        "Social Media Strategy",
+        "Social Media Management",
+        "Content Calendar Planning",
+        "Social Media Graphic Design",
+        "Social Media Advertising",
+        "Audience Engagement Strategy",
+        "Brand Awareness Campaigns",
+        "Social Media Performance Reporting"
+      ],
+      "featured": [
+        "social-media-management"
+      ],
+      "metaTitle": "Social Media Marketing & Management Services | Websoftrix",
+      "metaDescription": "Social media strategy, management, content calendars and paid social. Build an engaged audience that converts into customers.",
+      "demo_key": "category:social-media-marketing",
+      "source_image": "https://images.pexels.com/photos/6476256/pexels-photo-6476256.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "website-maintenance-support",
+      "number": "09",
+      "title": "Performance, Security & Technical Support",
+      "short": "Maintenance & Support",
+      "tagline": "A fast, secure website that never takes a day off.",
+      "description": "Speed optimisation, security hardening, malware cleanup, backups and ongoing maintenance — delivered by the same team that builds your site. We only offer security and cleanup services we can competently deliver and verify.",
+      "audience": "Website owners who can't afford downtime, hacks, or a site that gets slower every month.",
+      "icon": "ShieldCheck",
+      "accent": "bg-indigo-600",
+      "accentText": "text-indigo-600",
+      "image": "assets/images/categories/website-maintenance-support.png",
+      "imageAlt": "Original abstract Websoftrix artwork for Maintenance & Support",
+      "capabilities": [
+        "Website Speed Optimization",
+        "Core Web Vitals Improvements",
+        "WordPress Security Hardening",
+        "Malware Investigation & Cleanup",
+        "Website Backup & Recovery",
+        "WordPress Troubleshooting",
+        "Plugin & Theme Compatibility Fixes",
+        "Hosting Migration",
+        "SSL & HTTPS Configuration",
+        "Technical Website Audits",
+        "Website Monitoring & Maintenance",
+        "Website Accessibility Improvements"
+      ],
+      "featured": [
+        "speed-optimization",
+        "wordpress-security",
+        "website-maintenance"
+      ],
+      "metaTitle": "Website Maintenance, Speed & Security Services | Websoftrix",
+      "metaDescription": "Website speed optimisation, WordPress security hardening, malware cleanup, backups and maintenance. Fast, secure sites — monitored 24/7.",
+      "demo_key": "category:website-maintenance-support",
+      "source_image": "https://images.pexels.com/photos/39190479/pexels-photo-39190479.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    },
+    {
+      "slug": "custom-development",
+      "number": "10",
+      "title": "Custom Development & Integrations",
+      "short": "Custom Development",
+      "tagline": "Software that connects your website to the way your business actually works.",
+      "description": "Custom WordPress functionality, API integrations, CRM connections and workflow automation — scoped only where they match your verified needs and our delivery capacity.",
+      "audience": "Businesses whose website needs to do more than display pages — it needs to work with their tools.",
+      "icon": "Blocks",
+      "accent": "bg-cyan-600",
+      "accentText": "text-cyan-600",
+      "image": "assets/images/categories/custom-development.png",
+      "imageAlt": "Original abstract Websoftrix artwork for Custom Development",
+      "capabilities": [
+        "Custom WordPress Functionality",
+        "WordPress API Integrations",
+        "Third-Party Software Integrations",
+        "CRM Integration",
+        "Marketing Automation Integration",
+        "Custom Forms & Lead Capture Systems",
+        "Booking & Appointment Integrations",
+        "Workflow Automation",
+        "Custom Business Dashboards",
+        "Database-Driven Website Features"
+      ],
+      "featured": [
+        "wordpress-integrations",
+        "crm-automation"
+      ],
+      "metaTitle": "Custom Development & Integrations | Websoftrix",
+      "metaDescription": "Custom WordPress development, API integrations, CRM and workflow automation. Websites connected to your business systems.",
+      "demo_key": "category:custom-development",
+      "source_image": "https://images.pexels.com/photos/6476257/pexels-photo-6476257.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_inventory"
+    }
+  ],
+  "services": [
+    {
+      "slug": "custom-website-design",
+      "category": "web-design-development",
+      "title": "Custom Website Design",
+      "shortTitle": "Custom Website Design",
+      "tagline": "A website designed from scratch around your buyers — never from a template.",
+      "heroDescription": "We design bespoke websites that position your brand at a premium level and guide every visitor toward one outcome: contacting you. Research-led UX, distinctive visual identity and conversion psychology in every layout.",
+      "audience": "Established businesses whose current website undersells them, and growing companies launching a flagship online presence.",
+      "problems": [
+        "Your website looks like every competitor's — generic templates that erode trust.",
+        "Visitors land, browse briefly and leave without enquiring because the journey has no clear path.",
+        "Your brand feels premium offline but cheap online, costing you high-value clients.",
+        "Design decisions are made by taste, not by research into how your buyers actually decide."
+      ],
+      "deliverables": [
+        {
+          "title": "UX research & sitemap",
+          "description": "Buyer personas, competitor analysis and a sitemap structured around conversion paths."
+        },
+        {
+          "title": "Bespoke visual design",
+          "description": "Original layouts, typography and component systems designed for your brand — no templates."
+        },
+        {
+          "title": "Interactive prototypes",
+          "description": "Clickable Figma prototypes so you approve every screen before a line of code is written."
+        },
+        {
+          "title": "Responsive design system",
+          "description": "Pixel-perfect designs for desktop, tablet and mobile with reusable components."
+        },
+        {
+          "title": "Conversion copy framework",
+          "description": "Headlines and CTAs structured around your value proposition and buyer objections."
+        },
+        {
+          "title": "Design handover pack",
+          "description": "Developer-ready files, assets and guidelines for a flawless build."
+        }
+      ],
+      "process": [
+        {
+          "title": "Discover",
+          "description": "We workshop your goals, audience and competitors, then define success metrics for the redesign."
+        },
+        {
+          "title": "Design",
+          "description": "Wireframes evolve into high-fidelity designs, reviewed with you in structured feedback rounds."
+        },
+        {
+          "title": "Refine",
+          "description": "Usability review, accessibility checks and conversion optimisation before sign-off."
+        },
+        {
+          "title": "Build & launch",
+          "description": "Our developers build to the designs with performance budgets enforced from day one."
+        }
+      ],
+      "caseStudy": {
+        "title": "Professional services firm — flagship redesign",
+        "description": "A B2B consultancy replaced a dated brochure site with a bespoke design built around sector-specific landing pages.",
+        "result": "Qualified enquiries up 68% in 90 days",
+        "metric": "+68% enquiries"
+      },
+      "testimonial": {
+        "quote": "Websoftrix didn't just redesign our website — they redesigned how clients perceive us. We now win work we previously lost at the shortlist stage.",
+        "name": "Sarah Mitchell",
+        "role": "Managing Director, Consultancy"
+      },
+      "faqs": [
+        {
+          "q": "How long does a custom website design take?",
+          "a": "Most custom designs take 4–6 weeks from discovery to handover, depending on page count and feedback rounds. We agree a fixed timeline before starting."
+        },
+        {
+          "q": "Will I own the design files?",
+          "a": "Yes. On final payment you receive all Figma source files, exported assets and brand guidelines with full usage rights."
+        },
+        {
+          "q": "Do you design for mobile first?",
+          "a": "Always. Over 60% of your visitors will be on mobile, so we design mobile journeys first and scale up."
+        },
+        {
+          "q": "Can you redesign our existing website?",
+          "a": "Absolutely — redesigns are our speciality. We audit your current site, preserve what works, and modernise everything else."
+        }
+      ],
+      "related": [
+        "web-design-development/ui-ux-design",
+        "web-design-development/wordpress-development",
+        "web-design-development/landing-page-design",
+        "ecommerce-solutions/ecommerce-cro"
+      ],
+      "metaTitle": "Custom Website Design Services | Bespoke Web Design | Websoftrix",
+      "metaDescription": "Custom website design from Websoftrix: research-led UX, bespoke visuals and conversion-focused layouts. No templates — designed around your buyers.",
+      "keywords": [
+        "custom website design",
+        "bespoke web design",
+        "website design agency"
+      ],
+      "demo_key": "service:web-design-development/custom-website-design",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "wordpress-development",
+      "category": "web-design-development",
+      "title": "WordPress Website Development",
+      "shortTitle": "WordPress Development",
+      "tagline": "Fast, secure, editable WordPress sites — built properly, not patched together.",
+      "heroDescription": "We build WordPress websites that your team can actually update: clean code, custom themes, no bloated page builders unless you need them, and performance budgets enforced on every page.",
+      "audience": "Marketing teams who need editing freedom without developer dependency, and businesses burned by slow, hacked, plugin-stuffed WordPress sites.",
+      "problems": [
+        "Your WordPress site takes 6+ seconds to load and loses visitors before they see a word.",
+        "Every small change requires a developer because the site was built with rigid builders.",
+        "Plugin conflicts and outdated themes make the site fragile and hard to maintain.",
+        "Security patches are skipped because nobody knows what will break."
+      ],
+      "deliverables": [
+        {
+          "title": "Custom WordPress theme",
+          "description": "Hand-coded theme matched to your design — lightweight, accessible and easy to extend."
+        },
+        {
+          "title": "Intuitive editing experience",
+          "description": "Gutenberg blocks and custom fields so your team updates content without touching code."
+        },
+        {
+          "title": "Performance-first build",
+          "description": "90+ PageSpeed targets, image optimisation and lean plugin selection."
+        },
+        {
+          "title": "Security baseline",
+          "description": "Hardened configuration, least-privilege users and update protocols from launch."
+        },
+        {
+          "title": "SEO-ready structure",
+          "description": "Semantic HTML, schema-ready templates and clean URL architecture."
+        },
+        {
+          "title": "Training & documentation",
+          "description": "Recorded walkthroughs and a handover guide for your editors."
+        }
+      ],
+      "process": [
+        {
+          "title": "Audit & plan",
+          "description": "We review your current setup (or design) and plan architecture, plugins and integrations."
+        },
+        {
+          "title": "Build",
+          "description": "Custom theme development with weekly staging reviews so you see progress early."
+        },
+        {
+          "title": "Harden & optimise",
+          "description": "Security hardening, speed optimisation and cross-device testing."
+        },
+        {
+          "title": "Launch & train",
+          "description": "Zero-downtime migration, backups verified, and your team trained to edit confidently."
+        }
+      ],
+      "caseStudy": {
+        "title": "SaaS company — WordPress rebuild",
+        "description": "A growing SaaS firm moved from a bloated builder site to a custom WordPress theme with structured content.",
+        "result": "Load time cut from 5.8s to 1.4s; editors self-serve 100% of updates",
+        "metric": "4× faster"
+      },
+      "testimonial": {
+        "quote": "For the first time, our marketing team updates the site without filing tickets. And it loads instantly. Websoftrix built WordPress the way it should be built.",
+        "name": "David Okafor",
+        "role": "Head of Marketing, SaaS"
+      },
+      "faqs": [
+        {
+          "q": "Custom theme or Elementor?",
+          "a": "We recommend custom themes for performance and maintainability, but we build Elementor sites when your team needs visual editing. We'll advise honestly based on your use case."
+        },
+        {
+          "q": "Can you migrate our existing site to WordPress?",
+          "a": "Yes — we handle content migration, redirects and SEO preservation so you keep your rankings."
+        },
+        {
+          "q": "Do you build custom plugins?",
+          "a": "Yes, where off-the-shelf plugins fall short. We scope custom functionality only when it genuinely beats existing solutions."
+        },
+        {
+          "q": "What if our WordPress site is hacked?",
+          "a": "We offer malware investigation and cleanup as part of our security service — see WordPress Security Hardening."
+        }
+      ],
+      "related": [
+        "custom-development/wordpress-integrations",
+        "website-maintenance-support/wordpress-security",
+        "website-maintenance-support/speed-optimization",
+        "web-design-development/custom-website-design"
+      ],
+      "metaTitle": "WordPress Website Development Services | Websoftrix",
+      "metaDescription": "Custom WordPress development: hand-coded themes, fast performance, secure builds and easy editing. WordPress sites your team can actually manage.",
+      "keywords": [
+        "wordpress development",
+        "wordpress website design",
+        "custom wordpress theme"
+      ],
+      "demo_key": "service:web-design-development/wordpress-development",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "ui-ux-design",
+      "category": "web-design-development",
+      "title": "UI/UX Design",
+      "shortTitle": "UI/UX Design",
+      "tagline": "Interfaces people understand instantly — and businesses can measure.",
+      "heroDescription": "User-centred design backed by research, testing and analytics. We remove friction from every screen so users complete tasks faster and convert more often.",
+      "audience": "Product teams, SaaS companies and service businesses whose users struggle, bounce or abandon key journeys.",
+      "problems": [
+        "Users can't find what they need — support tickets and bounce rates prove it.",
+        "Design decisions are debated internally instead of tested with real users.",
+        "The product looks good but completion rates on key tasks keep falling.",
+        "Accessibility is an afterthought, excluding users and creating legal risk."
+      ],
+      "deliverables": [
+        {
+          "title": "UX research & journey maps",
+          "description": "Interviews, analytics review and journey mapping to find the real friction points."
+        },
+        {
+          "title": "Wireframes & prototypes",
+          "description": "Testable prototypes validated with users before design investment."
+        },
+        {
+          "title": "UI design system",
+          "description": "Components, tokens and patterns that keep the product consistent at scale."
+        },
+        {
+          "title": "Usability testing",
+          "description": "Moderated sessions with real users and prioritised, evidence-based fixes."
+        },
+        {
+          "title": "Accessibility compliance",
+          "description": "WCAG 2.2 AA design standards baked into every component."
+        },
+        {
+          "title": "Developer handover",
+          "description": "Specs, assets and redlines that make implementation straightforward."
+        }
+      ],
+      "process": [
+        {
+          "title": "Research",
+          "description": "We combine analytics, interviews and heuristic review to identify the highest-impact UX issues."
+        },
+        {
+          "title": "Prototype",
+          "description": "Solutions are prototyped and tested with users — not just stakeholders."
+        },
+        {
+          "title": "Design",
+          "description": "Validated flows become polished UI within a scalable design system."
+        },
+        {
+          "title": "Measure",
+          "description": "Post-launch analytics and task-success tracking prove the redesign worked."
+        }
+      ],
+      "caseStudy": {
+        "title": "B2B platform — onboarding redesign",
+        "description": "A B2B platform's onboarding completion was stalling at 31%. We researched, prototyped and redesigned the flow.",
+        "result": "Completion rose to 74% within one release cycle",
+        "metric": "+43 pts completion"
+      },
+      "testimonial": {
+        "quote": "Websoftrix brought rigour we were missing — every design decision backed by user evidence. Our activation rate speaks for itself.",
+        "name": "Priya Nair",
+        "role": "Product Lead, B2B Platform"
+      },
+      "faqs": [
+        {
+          "q": "What's the difference between UI and UX design?",
+          "a": "UX is how the product works (journeys, flows, usability); UI is how it looks (visual design, components). We deliver both as one integrated service."
+        },
+        {
+          "q": "Do you run user testing?",
+          "a": "Yes — moderated usability testing with real users from your audience, with findings prioritised by impact."
+        },
+        {
+          "q": "Can you work with our in-house developers?",
+          "a": "Absolutely. We hand over design systems and specs your developers can implement, or we build with them."
+        },
+        {
+          "q": "Is accessibility included?",
+          "a": "Yes. WCAG 2.2 AA is our baseline, not an add-on."
+        }
+      ],
+      "related": [
+        "web-design-development/custom-website-design",
+        "web-design-development/landing-page-design",
+        "ecommerce-solutions/ecommerce-cro",
+        "content-marketing/conversion-copywriting"
+      ],
+      "metaTitle": "UI/UX Design Services | Research-Led Interface Design | Websoftrix",
+      "metaDescription": "UI/UX design services: user research, prototyping, design systems and usability testing. Interfaces that convert — backed by evidence.",
+      "keywords": [
+        "ui ux design",
+        "ux design services",
+        "user interface design"
+      ],
+      "demo_key": "service:web-design-development/ui-ux-design",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "landing-page-design",
+      "category": "web-design-development",
+      "title": "Landing Page Design",
+      "shortTitle": "Landing Page Design",
+      "tagline": "One page, one goal, zero distractions — built to turn clicks into customers.",
+      "heroDescription": "High-converting landing pages for campaigns, launches and lead generation. Message-matched to your ads, designed for speed, and tested against real conversion data.",
+      "audience": "Marketing teams running paid campaigns whose traffic lands on generic pages that don't convert.",
+      "problems": [
+        "Ad clicks land on your homepage — and 95% of visitors leave without converting.",
+        "Each campaign needs a custom page, but design and dev take weeks.",
+        "Pages load slowly on mobile, killing the conversion rate paid media should deliver.",
+        "Headlines promise one thing; the page talks about something else entirely."
+      ],
+      "deliverables": [
+        {
+          "title": "Message-matched layouts",
+          "description": "Pages aligned to ad copy and audience intent for maximum quality score and conversion."
+        },
+        {
+          "title": "Conversion copy structure",
+          "description": "Headlines, proof and CTAs ordered by buyer psychology."
+        },
+        {
+          "title": "Speed-optimised builds",
+          "description": "Sub-2-second loads on 4G, even with video and rich media."
+        },
+        {
+          "title": "A/B test variants",
+          "description": "Test-ready variants for headlines, offers and form lengths."
+        },
+        {
+          "title": "Tracking setup",
+          "description": "Conversion events wired into your analytics and ad platforms."
+        },
+        {
+          "title": "Reusable templates",
+          "description": "A landing page system your team can launch in days, not weeks."
+        }
+      ],
+      "process": [
+        {
+          "title": "Brief",
+          "description": "We define the offer, audience and success metric for the page."
+        },
+        {
+          "title": "Design & write",
+          "description": "Layout and copy developed together — structure follows persuasion, not decoration."
+        },
+        {
+          "title": "Build & test",
+          "description": "Fast build, device testing and tracking verification."
+        },
+        {
+          "title": "Optimise",
+          "description": "Post-launch A/B testing to squeeze more conversions from the same traffic."
+        }
+      ],
+      "caseStudy": {
+        "title": "Lead generation campaign — dedicated landing pages",
+        "description": "A services firm sent paid traffic to its homepage. We built three message-matched landing pages, one per campaign.",
+        "result": "Conversion rate rose from 2.1% to 8.7%",
+        "metric": "4× conversion"
+      },
+      "testimonial": {
+        "quote": "The landing pages paid for themselves in the first week. Same ad spend, four times the leads.",
+        "name": "Marcus Lee",
+        "role": "Growth Manager, Services Firm"
+      },
+      "faqs": [
+        {
+          "q": "How fast can you deliver a landing page?",
+          "a": "A single landing page typically takes 1–2 weeks including copy. Template systems make subsequent pages faster."
+        },
+        {
+          "q": "Do you write the copy?",
+          "a": "Yes — landing page copywriting is included, structured around your offer and audience."
+        },
+        {
+          "q": "Can you A/B test the page?",
+          "a": "Yes. We build test variants and can run structured experiments with your traffic."
+        },
+        {
+          "q": "Which platforms do you build on?",
+          "a": "WordPress, standalone HTML, or your existing stack — whichever keeps load times lowest."
+        }
+      ],
+      "related": [
+        "digital-marketing/google-ads",
+        "digital-marketing/meta-ads",
+        "content-marketing/conversion-copywriting",
+        "ecommerce-solutions/ecommerce-cro"
+      ],
+      "metaTitle": "Landing Page Design Services | High-Converting Landing Pages | Websoftrix",
+      "metaDescription": "Landing page design that converts: message-matched layouts, conversion copy and sub-2s loads. Turn paid clicks into customers with Websoftrix.",
+      "keywords": [
+        "landing page design",
+        "landing page conversion",
+        "lead generation landing pages"
+      ],
+      "demo_key": "service:web-design-development/landing-page-design",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "ecommerce-website-development",
+      "category": "ecommerce-solutions",
+      "title": "E-commerce Website Development",
+      "shortTitle": "E-commerce Development",
+      "tagline": "Stores engineered around one metric: revenue per visitor.",
+      "heroDescription": "End-to-end e-commerce builds on Shopify and WooCommerce — storefront design, checkout optimisation, payments, fulfilment integrations and the performance work that keeps conversion high as you scale.",
+      "audience": "Retailers and D2C brands launching a store or replacing one that caps their growth.",
+      "problems": [
+        "Your store looks fine but checkout abandonment is eating your margins.",
+        "Product pages don't answer the questions shoppers need to buy with confidence.",
+        "Inventory, orders and marketing tools don't talk to each other — manual work everywhere.",
+        "The store slows down as the catalogue grows, and mobile conversion collapses."
+      ],
+      "deliverables": [
+        {
+          "title": "Storefront design & build",
+          "description": "Bespoke Shopify/WooCommerce themes designed for browsing and buying."
+        },
+        {
+          "title": "Checkout optimisation",
+          "description": "Frictionless checkout with express payments and guest checkout."
+        },
+        {
+          "title": "Payment gateway integration",
+          "description": "Stripe, PayPal, Apple Pay and local methods configured and tested."
+        },
+        {
+          "title": "Catalogue & inventory sync",
+          "description": "ERP/POS integration so stock levels are always accurate."
+        },
+        {
+          "title": "Product page system",
+          "description": "Templates with imagery, reviews, variants and trust signals that sell."
+        },
+        {
+          "title": "Analytics & tracking",
+          "description": "Enhanced e-commerce tracking so every funnel step is measurable."
+        }
+      ],
+      "process": [
+        {
+          "title": "Strategy",
+          "description": "Platform selection, catalogue planning and revenue modelling."
+        },
+        {
+          "title": "Design",
+          "description": "Storefront and product page designs validated against conversion benchmarks."
+        },
+        {
+          "title": "Build",
+          "description": "Theme development, integrations and payment testing in staging."
+        },
+        {
+          "title": "Launch & grow",
+          "description": "Migration with zero SEO loss, then CRO experiments to grow revenue per visitor."
+        }
+      ],
+      "caseStudy": {
+        "title": "Fashion retailer — Shopify rebuild",
+        "description": "A fashion brand's WooCommerce store was slow and hard to manage. We rebuilt on Shopify with a bespoke theme.",
+        "result": "Revenue per visitor up 41% in the first quarter",
+        "metric": "+41% RPV"
+      },
+      "testimonial": {
+        "quote": "Websoftrix rebuilt our store and conversion jumped immediately. The product pages finally sell the way our in-store team does.",
+        "name": "Elena Rossi",
+        "role": "Founder, Fashion Retailer"
+      },
+      "faqs": [
+        {
+          "q": "Shopify or WooCommerce — which should we choose?",
+          "a": "It depends on your catalogue, team and growth plans. We give an honest platform recommendation after a discovery session — no platform bias."
+        },
+        {
+          "q": "Can you migrate our existing store?",
+          "a": "Yes. We migrate products, customers, orders and SEO redirects with zero downtime."
+        },
+        {
+          "q": "Do you handle payments and fulfilment integrations?",
+          "a": "Yes — payment gateways, shipping providers, inventory systems and marketing tools."
+        },
+        {
+          "q": "What does an e-commerce build cost?",
+          "a": "It depends on catalogue size and integrations. Book a discovery call for a fixed, transparent quote."
+        }
+      ],
+      "related": [
+        "ecommerce-solutions/shopify-development",
+        "ecommerce-solutions/woocommerce-development",
+        "ecommerce-solutions/ecommerce-cro",
+        "seo-services/ecommerce-seo"
+      ],
+      "metaTitle": "E-commerce Website Development | Shopify & WooCommerce | Websoftrix",
+      "metaDescription": "E-commerce website development on Shopify & WooCommerce: optimised checkout, payments, inventory sync and stores built to maximise revenue per visitor.",
+      "keywords": [
+        "ecommerce website development",
+        "online store development",
+        "shopify development"
+      ],
+      "demo_key": "service:ecommerce-solutions/ecommerce-website-development",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "shopify-development",
+      "category": "ecommerce-solutions",
+      "title": "Shopify Store Development",
+      "shortTitle": "Shopify Development",
+      "tagline": "Bespoke Shopify stores that look like your brand — not like everyone else's.",
+      "heroDescription": "Custom Shopify themes, app integrations and checkout extensions. We go beyond off-the-shelf themes to build stores that match your brand and your conversion goals.",
+      "audience": "D2C brands and retailers who want Shopify's reliability without a generic-looking store.",
+      "problems": [
+        "Your Shopify theme looks like a hundred other stores — no brand distinction.",
+        "The apps you need don't exist, or they slow the store to a crawl.",
+        "Checkout customisation is impossible with your current theme.",
+        "Mobile shopping experience lags behind desktop, where most revenue should be."
+      ],
+      "deliverables": [
+        {
+          "title": "Custom Shopify theme",
+          "description": "Hand-coded Liquid theme matched to your brand identity."
+        },
+        {
+          "title": "App audit & selection",
+          "description": "Lean app stack — only apps that earn their performance cost."
+        },
+        {
+          "title": "Checkout customisation",
+          "description": "Shopify Plus checkout extensions where your plan allows."
+        },
+        {
+          "title": "Subscriptions & bundles",
+          "description": "Recharge, bundles, pre-orders and loyalty configured correctly."
+        },
+        {
+          "title": "Speed optimisation",
+          "description": "Core Web Vitals in the green on product and collection pages."
+        },
+        {
+          "title": "Migration support",
+          "description": "From WooCommerce, Magento or another platform with SEO preserved."
+        }
+      ],
+      "process": [
+        {
+          "title": "Audit",
+          "description": "Current store review: theme, apps, speed and conversion bottlenecks."
+        },
+        {
+          "title": "Design",
+          "description": "Bespoke theme design aligned to brand and shopping behaviour."
+        },
+        {
+          "title": "Build",
+          "description": "Theme development with app integrations tested in staging."
+        },
+        {
+          "title": "Launch",
+          "description": "Go-live with tracking verified and staff trained."
+        }
+      ],
+      "caseStudy": {
+        "title": "Beauty brand — custom Shopify theme",
+        "description": "A beauty D2C brand replaced a generic theme with a bespoke build featuring shade finders and bundles.",
+        "result": "Average order value up 27%",
+        "metric": "+27% AOV"
+      },
+      "testimonial": {
+        "quote": "Our store finally feels like our brand. And the speed improvements alone lifted mobile conversion noticeably.",
+        "name": "Amara Chen",
+        "role": "E-commerce Director, Beauty Brand"
+      },
+      "faqs": [
+        {
+          "q": "Do you work with Shopify Plus?",
+          "a": "Yes — including checkout customisation, Shopify Functions and B2B features."
+        },
+        {
+          "q": "Can you build custom apps?",
+          "a": "We build custom Shopify apps and functions when no existing app meets the requirement."
+        },
+        {
+          "q": "Will a custom theme slow down our store?",
+          "a": "No — hand-coded themes are typically faster than bloated premium themes. We enforce performance budgets."
+        },
+        {
+          "q": "Can you migrate us from WooCommerce?",
+          "a": "Yes, with products, customers, orders and redirects handled."
+        }
+      ],
+      "related": [
+        "ecommerce-solutions/ecommerce-website-development",
+        "ecommerce-solutions/woocommerce-development",
+        "ecommerce-solutions/ecommerce-cro",
+        "seo-services/ecommerce-seo"
+      ],
+      "metaTitle": "Shopify Store Development Services | Custom Shopify Themes | Websoftrix",
+      "metaDescription": "Custom Shopify development: bespoke themes, app integrations, checkout customisation and speed optimisation. A store that looks like your brand.",
+      "keywords": [
+        "shopify development",
+        "shopify store design",
+        "custom shopify theme"
+      ],
+      "demo_key": "service:ecommerce-solutions/shopify-development",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "woocommerce-development",
+      "category": "ecommerce-solutions",
+      "title": "WooCommerce Store Development",
+      "shortTitle": "WooCommerce Development",
+      "tagline": "WooCommerce stores with the flexibility of WordPress and the discipline of e-commerce.",
+      "heroDescription": "Custom WooCommerce builds that leverage WordPress content power for selling: rich product storytelling, flexible checkout and integrations with your existing business systems.",
+      "audience": "Businesses already on WordPress, or those wanting content-led commerce without platform lock-in.",
+      "problems": [
+        "Your WooCommerce store feels like a plugin bolted onto a blog — not a real shop.",
+        "Checkout is clunky and losing mobile buyers at the final step.",
+        "Stock levels in the store don't match reality, causing oversells and refunds.",
+        "Extensions conflict with each other and updates break checkout regularly."
+      ],
+      "deliverables": [
+        {
+          "title": "Custom WooCommerce theme",
+          "description": "Bespoke storefront design integrated with your WordPress content."
+        },
+        {
+          "title": "Checkout & payments",
+          "description": "Streamlined checkout with Stripe, PayPal and express wallets."
+        },
+        {
+          "title": "Inventory integration",
+          "description": "Sync with your POS/ERP so stock is always accurate."
+        },
+        {
+          "title": "Extension management",
+          "description": "Curated, compatible extension stack — tested against updates."
+        },
+        {
+          "title": "Product storytelling",
+          "description": "Rich product pages with video, reviews and comparison tables."
+        },
+        {
+          "title": "Performance & security",
+          "description": "Fast storefronts with hardened WooCommerce security."
+        }
+      ],
+      "process": [
+        {
+          "title": "Plan",
+          "description": "Catalogue structure, extension stack and integration mapping."
+        },
+        {
+          "title": "Design",
+          "description": "Storefront and product page designs built for conversion."
+        },
+        {
+          "title": "Build",
+          "description": "Theme + WooCommerce configuration with staging reviews."
+        },
+        {
+          "title": "Launch",
+          "description": "Data migration, payment testing and team training."
+        }
+      ],
+      "caseStudy": {
+        "title": "Specialist retailer — WooCommerce rebuild",
+        "description": "A specialist retailer rebuilt its WooCommerce store with inventory sync to its warehouse system.",
+        "result": "Oversells eliminated; checkout completion up 19%",
+        "metric": "+19% checkout"
+      },
+      "testimonial": {
+        "quote": "Websoftrix made WooCommerce feel like a proper e-commerce platform. Stock is accurate, checkout is smooth, and updates no longer break things.",
+        "name": "Tom Becker",
+        "role": "Operations Manager, Retailer"
+      },
+      "faqs": [
+        {
+          "q": "Is WooCommerce right for our business?",
+          "a": "If you want WordPress content flexibility and no platform fees, often yes. We'll assess your catalogue and growth plans honestly."
+        },
+        {
+          "q": "Can you integrate with our inventory system?",
+          "a": "Yes — we integrate with common POS and ERP systems via API."
+        },
+        {
+          "q": "How do you prevent extension conflicts?",
+          "a": "We curate a minimal, tested extension stack and verify compatibility before every update cycle."
+        },
+        {
+          "q": "Do you offer ongoing WooCommerce support?",
+          "a": "Yes — maintenance plans covering updates, backups, security and performance."
+        }
+      ],
+      "related": [
+        "ecommerce-solutions/ecommerce-website-development",
+        "ecommerce-solutions/shopify-development",
+        "website-maintenance-support/wordpress-security",
+        "seo-services/ecommerce-seo"
+      ],
+      "metaTitle": "WooCommerce Store Development Services | Websoftrix",
+      "metaDescription": "WooCommerce development: custom storefronts, streamlined checkout, inventory integration and secure, fast stores built on WordPress.",
+      "keywords": [
+        "woocommerce development",
+        "woocommerce store",
+        "wordpress ecommerce"
+      ],
+      "demo_key": "service:ecommerce-solutions/woocommerce-development",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "ecommerce-cro",
+      "category": "ecommerce-solutions",
+      "title": "E-commerce Conversion Rate Optimization",
+      "shortTitle": "E-commerce CRO",
+      "tagline": "More revenue from the traffic you already have.",
+      "heroDescription": "Systematic CRO for online stores: funnel analysis, product page optimisation, checkout experiments and A/B testing that compounds revenue per visitor.",
+      "audience": "Store owners with traffic but disappointing conversion — or growing stores that need the next revenue lever.",
+      "problems": [
+        "Thousands of visitors, but conversion stuck below 1.5% with no clear reason why.",
+        "Product pages answer none of the questions shoppers actually have before buying.",
+        "Checkout abandonment is high, especially on mobile.",
+        "Discounting is the only lever being pulled — margins are suffering."
+      ],
+      "deliverables": [
+        {
+          "title": "Funnel & analytics audit",
+          "description": "Where shoppers drop off, and why — backed by data, not opinions."
+        },
+        {
+          "title": "Product page optimisation",
+          "description": "Imagery, copy, reviews, variants and trust signals restructured to sell."
+        },
+        {
+          "title": "Checkout experiments",
+          "description": "Tested changes to forms, payments and upsells."
+        },
+        {
+          "title": "A/B testing programme",
+          "description": "Prioritised experiment backlog with statistically sound results."
+        },
+        {
+          "title": "Cart & recovery flows",
+          "description": "Abandoned cart and post-purchase flows that recover revenue."
+        },
+        {
+          "title": "CRO reporting",
+          "description": "Revenue impact reported per experiment — no vanity metrics."
+        }
+      ],
+      "process": [
+        {
+          "title": "Analyse",
+          "description": "Analytics, heatmaps and session recordings reveal the biggest leaks."
+        },
+        {
+          "title": "Prioritise",
+          "description": "Experiments ranked by expected revenue impact and effort."
+        },
+        {
+          "title": "Test",
+          "description": "A/B tests run with proper sample sizes and significance thresholds."
+        },
+        {
+          "title": "Scale",
+          "description": "Winners rolled out; learnings feed the next experiment cycle."
+        }
+      ],
+      "caseStudy": {
+        "title": "Homeware store — CRO programme",
+        "description": "A homeware store with 40k monthly visits ran a 3-month CRO programme across product pages and checkout.",
+        "result": "Conversion up from 1.8% to 2.9% — £38k additional monthly revenue",
+        "metric": "+61% conversion"
+      },
+      "testimonial": {
+        "quote": "Websoftrix found leaks we didn't know existed. The testing programme paid for itself within the first month.",
+        "name": "Lucy Hart",
+        "role": "Founder, Homeware Store"
+      },
+      "faqs": [
+        {
+          "q": "How much traffic do we need for CRO to work?",
+          "a": "Meaningful testing needs roughly 5,000+ monthly sessions on tested pages. Below that, we focus on heuristic fixes with strong evidence."
+        },
+        {
+          "q": "How long until we see results?",
+          "a": "First wins typically land within 4–6 weeks. CRO compounds — month three outperforms month one."
+        },
+        {
+          "q": "Do you implement the changes or just recommend them?",
+          "a": "We implement. Recommendations without execution don't move revenue."
+        },
+        {
+          "q": "Which platforms do you support?",
+          "a": "Shopify, WooCommerce and custom stacks."
+        }
+      ],
+      "related": [
+        "ecommerce-solutions/ecommerce-website-development",
+        "ecommerce-solutions/shopify-development",
+        "web-design-development/landing-page-design",
+        "seo-services/ecommerce-seo"
+      ],
+      "metaTitle": "E-commerce Conversion Rate Optimization Services | Websoftrix",
+      "metaDescription": "E-commerce CRO: funnel analysis, product page optimisation and A/B testing that grows revenue per visitor. More sales from existing traffic.",
+      "keywords": [
+        "ecommerce cro",
+        "conversion rate optimization",
+        "shopify conversion"
+      ],
+      "demo_key": "service:ecommerce-solutions/ecommerce-cro",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "comprehensive-seo",
+      "category": "seo-services",
+      "title": "Comprehensive SEO Services",
+      "shortTitle": "SEO Services",
+      "tagline": "Organic growth as a system — technical, content and authority working together.",
+      "heroDescription": "A complete SEO programme: technical foundations, search-intent content, digital PR and local visibility. Managed monthly with transparent reporting tied to pipeline, not just rankings.",
+      "audience": "Businesses that depend on enquiries or sales and want organic growth that compounds instead of plateauing.",
+      "problems": [
+        "Traffic is flat or declining despite publishing content regularly.",
+        "Rankings exist for vanity keywords that bring no customers.",
+        "Technical issues silently cap growth — crawl errors, slow pages, duplicate content.",
+        "Competitors outrank you for the searches your buyers actually make."
+      ],
+      "deliverables": [
+        {
+          "title": "Technical SEO foundation",
+          "description": "Crawlability, indexation, speed and structured data fixed and maintained."
+        },
+        {
+          "title": "Keyword & intent mapping",
+          "description": "Every target mapped to buyer intent and a page built to satisfy it."
+        },
+        {
+          "title": "Content production",
+          "description": "SEO content written and optimised by specialists — see SEO Content Writing."
+        },
+        {
+          "title": "Digital PR & links",
+          "description": "Authority building through relevant, editorial links — never link schemes."
+        },
+        {
+          "title": "Local SEO",
+          "description": "Google Business Profile and local rankings for multi-location visibility."
+        },
+        {
+          "title": "Monthly reporting",
+          "description": "Rankings, traffic and pipeline impact in plain English."
+        }
+      ],
+      "process": [
+        {
+          "title": "Audit",
+          "description": "Full technical, content and competitor audit with prioritised roadmap."
+        },
+        {
+          "title": "Foundation",
+          "description": "Technical fixes and site architecture improvements in the first 30 days."
+        },
+        {
+          "title": "Content & authority",
+          "description": "Publishing cadence plus link acquisition targeting revenue keywords."
+        },
+        {
+          "title": "Report & iterate",
+          "description": "Monthly reporting and quarterly strategy reviews."
+        }
+      ],
+      "caseStudy": {
+        "title": "B2B services firm — 12-month SEO programme",
+        "description": "A B2B firm with flat traffic invested in a full SEO programme: technical rebuild, intent-mapped content and digital PR.",
+        "result": "Organic enquiries up 3.2× in 12 months",
+        "metric": "3.2× enquiries"
+      },
+      "testimonial": {
+        "quote": "Websoftrix treats SEO like a revenue channel, not a reporting exercise. Every month we see exactly what organic search delivered.",
+        "name": "James Whitfield",
+        "role": "Marketing Director, B2B Services"
+      },
+      "faqs": [
+        {
+          "q": "How long until SEO works?",
+          "a": "Technical wins can appear in 4–8 weeks; meaningful pipeline growth typically takes 3–6 months. Anyone promising faster is selling shortcuts."
+        },
+        {
+          "q": "Do you guarantee rankings?",
+          "a": "No honest agency can. We guarantee process, transparency and effort — and we report against pipeline metrics."
+        },
+        {
+          "q": "What's included in monthly SEO?",
+          "a": "Technical monitoring, content production, link acquisition, local optimisation and reporting — scoped to your goals."
+        },
+        {
+          "q": "Can SEO work alongside our website rebuild?",
+          "a": "Yes — we integrate SEO into builds so you launch with foundations already in place."
+        }
+      ],
+      "related": [
+        "seo-services/technical-seo-audit",
+        "seo-services/local-seo",
+        "seo-services/ecommerce-seo",
+        "ai-search-optimization/aeo-geo"
+      ],
+      "metaTitle": "SEO Services | Comprehensive Organic Growth | Websoftrix",
+      "metaDescription": "Comprehensive SEO services: technical SEO, intent-mapped content, digital PR and local SEO. Organic growth reported against pipeline, not vanity metrics.",
+      "keywords": [
+        "seo services",
+        "seo agency",
+        "organic search marketing"
+      ],
+      "demo_key": "service:seo-services/comprehensive-seo",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "technical-seo-audit",
+      "category": "seo-services",
+      "title": "Technical SEO Audits",
+      "shortTitle": "Technical SEO Audit",
+      "tagline": "Find every technical issue capping your rankings — with a fix list your developers will love.",
+      "heroDescription": "Deep technical audits covering crawlability, indexation, Core Web Vitals, schema, internal linking and log-file analysis. Delivered as a prioritised, developer-ready fix list.",
+      "audience": "Site owners and developers who suspect technical issues are limiting growth but can't see exactly what or where.",
+      "problems": [
+        "Pages aren't indexed — or worse, the wrong pages are.",
+        "Core Web Vitals are failing and nobody knows which templates are responsible.",
+        "Duplicate content and orphan pages waste crawl budget on a large site.",
+        "Previous audits produced 200-page PDFs nobody implemented."
+      ],
+      "deliverables": [
+        {
+          "title": "Crawl & indexation analysis",
+          "description": "Full crawl with coverage, orphan and duplicate analysis."
+        },
+        {
+          "title": "Core Web Vitals diagnosis",
+          "description": "Template-level performance issues with specific fixes."
+        },
+        {
+          "title": "Schema & structured data audit",
+          "description": "What's missing, what's invalid, and what to add."
+        },
+        {
+          "title": "Internal linking review",
+          "description": "Link equity flow mapped with orphan and cannibalisation fixes."
+        },
+        {
+          "title": "Log-file analysis",
+          "description": "How Googlebot actually crawls your site — and where it wastes budget."
+        },
+        {
+          "title": "Prioritised fix roadmap",
+          "description": "Every issue ranked by impact with developer-ready instructions."
+        }
+      ],
+      "process": [
+        {
+          "title": "Crawl & collect",
+          "description": "Full site crawl, Search Console data and log files analysed."
+        },
+        {
+          "title": "Diagnose",
+          "description": "Issues categorised by impact: critical, high, medium, low."
+        },
+        {
+          "title": "Prioritise",
+          "description": "Roadmap sequenced so your developers fix what matters first."
+        },
+        {
+          "title": "Verify",
+          "description": "Post-fix re-crawl confirms issues resolved and rankings recovering."
+        }
+      ],
+      "caseStudy": {
+        "title": "Large brochure site — technical audit",
+        "description": "A 2,000-page site with declining traffic received a full technical audit revealing indexation and template performance issues.",
+        "result": "Indexed pages up 64% after fixes; traffic recovered within 90 days",
+        "metric": "+64% indexed"
+      },
+      "testimonial": {
+        "quote": "The first audit we've actually implemented — because every fix was specific enough for our developers to action immediately.",
+        "name": "Rachel Kim",
+        "role": "Digital Manager, Publisher"
+      },
+      "faqs": [
+        {
+          "q": "How long does an audit take?",
+          "a": "1–2 weeks for most sites. Large or complex sites may take 3 weeks."
+        },
+        {
+          "q": "Do you implement the fixes?",
+          "a": "We can — either as a standalone implementation project or alongside your developers."
+        },
+        {
+          "q": "What's the difference between an audit and ongoing SEO?",
+          "a": "An audit is a one-time diagnosis with a fix list. Ongoing SEO implements, monitors and builds on those fixes monthly."
+        },
+        {
+          "q": "Will the audit include Core Web Vitals?",
+          "a": "Yes — template-level CWV diagnosis with specific remediation steps."
+        }
+      ],
+      "related": [
+        "seo-services/comprehensive-seo",
+        "website-maintenance-support/speed-optimization",
+        "seo-services/local-seo",
+        "ai-search-optimization/aeo-geo"
+      ],
+      "metaTitle": "Technical SEO Audit Services | Websoftrix",
+      "metaDescription": "Technical SEO audits: crawlability, indexation, Core Web Vitals, schema and internal linking. A prioritised, developer-ready fix roadmap.",
+      "keywords": [
+        "technical seo audit",
+        "seo audit services",
+        "website seo audit"
+      ],
+      "demo_key": "service:seo-services/technical-seo-audit",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "local-seo",
+      "category": "seo-services",
+      "title": "Local SEO Services",
+      "shortTitle": "Local SEO",
+      "tagline": "Own the map pack and the 'near me' searches that drive local revenue.",
+      "heroDescription": "Google Business Profile optimisation, local citations, review strategy and location pages that put your business in front of nearby buyers ready to act.",
+      "audience": "Multi-location businesses, trades, clinics and local services competing for nearby customers.",
+      "problems": [
+        "Competitors dominate the map pack for your most valuable searches.",
+        "Your Google Business Profile is incomplete, outdated or poorly reviewed.",
+        "Location pages are thin copies of each other — Google ignores them.",
+        "Reviews are few, old, or unanswered, eroding local trust."
+      ],
+      "deliverables": [
+        {
+          "title": "Google Business Profile optimisation",
+          "description": "Categories, services, photos and posts managed for maximum visibility."
+        },
+        {
+          "title": "Citation building",
+          "description": "Consistent NAP across authoritative local directories."
+        },
+        {
+          "title": "Review generation system",
+          "description": "Ethical review request flows that build social proof at scale."
+        },
+        {
+          "title": "Location page strategy",
+          "description": "Genuinely useful location pages — not doorway pages."
+        },
+        {
+          "title": "Local schema & data",
+          "description": "LocalBusiness schema and accurate structured data."
+        },
+        {
+          "title": "Local rank tracking",
+          "description": "Map pack and local keyword visibility reported monthly."
+        }
+      ],
+      "process": [
+        {
+          "title": "Local audit",
+          "description": "Profile, citations, reviews and competitor map pack analysis."
+        },
+        {
+          "title": "Optimise",
+          "description": "Profiles, citations and pages rebuilt for local relevance."
+        },
+        {
+          "title": "Reviews & content",
+          "description": "Review systems and local content that build trust and rankings."
+        },
+        {
+          "title": "Monitor",
+          "description": "Monthly tracking of map pack positions and calls/directions."
+        }
+      ],
+      "caseStudy": {
+        "title": "Multi-location clinic group — local SEO",
+        "description": "A clinic group with 6 locations optimised profiles, citations and review systems across all sites.",
+        "result": "Map pack top-3 positions for 78% of target searches",
+        "metric": "78% top-3"
+      },
+      "testimonial": {
+        "quote": "Calls from Google are up dramatically. Websoftrix made each location visible in its own market — something we'd failed to do for years.",
+        "name": "Dr. Helen Park",
+        "role": "Practice Manager, Clinic Group"
+      },
+      "faqs": [
+        {
+          "q": "How long does local SEO take?",
+          "a": "Profile improvements can lift visibility in 4–8 weeks; sustained map pack dominance typically takes 3–6 months."
+        },
+        {
+          "q": "Do you manage our Google Business Profile?",
+          "a": "Yes — optimisation, posts, Q&A and review responses, or we train your team."
+        },
+        {
+          "q": "Can you help with reviews?",
+          "a": "We build ethical review request systems. We never buy or fake reviews."
+        },
+        {
+          "q": "Do you create location pages?",
+          "a": "Yes — genuinely differentiated pages per location, built to rank and convert."
+        }
+      ],
+      "related": [
+        "seo-services/comprehensive-seo",
+        "seo-services/technical-seo-audit",
+        "content-marketing/seo-content-writing",
+        "ai-search-optimization/aeo-geo"
+      ],
+      "metaTitle": "Local SEO Services | Google Business Profile & Map Pack | Websoftrix",
+      "metaDescription": "Local SEO services: Google Business Profile optimisation, citations, reviews and location pages. Own the map pack for your most valuable searches.",
+      "keywords": [
+        "local seo services",
+        "google business profile",
+        "local seo agency"
+      ],
+      "demo_key": "service:seo-services/local-seo",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "ecommerce-seo",
+      "category": "seo-services",
+      "title": "E-commerce SEO",
+      "shortTitle": "E-commerce SEO",
+      "tagline": "Product and category pages that rank — and convert the traffic they earn.",
+      "heroDescription": "SEO for online stores: category architecture, product page optimisation, faceted navigation control and schema that wins rich results in competitive shopping searches.",
+      "audience": "Online retailers whose product pages are invisible in organic search while competitors take the clicks.",
+      "problems": [
+        "Category pages are thin and rank for nothing valuable.",
+        "Faceted navigation creates thousands of duplicate URLs diluting rankings.",
+        "Product pages lack the content and schema to compete in shopping searches.",
+        "Out-of-stock and seasonal products create index bloat and crawl waste."
+      ],
+      "deliverables": [
+        {
+          "title": "Category architecture",
+          "description": "Keyword-mapped category structure that captures commercial intent."
+        },
+        {
+          "title": "Product page optimisation",
+          "description": "Content, imagery and schema built to rank and convert."
+        },
+        {
+          "title": "Faceted navigation control",
+          "description": "Canonicalisation and parameter handling that protects rankings."
+        },
+        {
+          "title": "Product schema",
+          "description": "Product, Offer and Review schema for rich results."
+        },
+        {
+          "title": "Internal linking system",
+          "description": "Category-to-product linking that distributes authority."
+        },
+        {
+          "title": "Inventory-aware SEO",
+          "description": "Out-of-stock handling that preserves equity and rankings."
+        }
+      ],
+      "process": [
+        {
+          "title": "Store audit",
+          "description": "Crawl, architecture and competitor analysis for your category."
+        },
+        {
+          "title": "Architecture",
+          "description": "Category and internal linking structure rebuilt around search demand."
+        },
+        {
+          "title": "Optimise",
+          "description": "Product and category pages optimised in priority order."
+        },
+        {
+          "title": "Monitor",
+          "description": "Non-brand traffic and revenue tracked monthly."
+        }
+      ],
+      "caseStudy": {
+        "title": "Specialist retailer — e-commerce SEO",
+        "description": "A specialist retailer rebuilt category architecture and optimised top product pages for commercial keywords.",
+        "result": "Non-brand organic revenue up 52% in 6 months",
+        "metric": "+52% revenue"
+      },
+      "testimonial": {
+        "quote": "Our category pages finally rank for the searches that matter. Organic revenue is now our fastest-growing channel.",
+        "name": "Oliver Grant",
+        "role": "E-commerce Manager, Retailer"
+      },
+      "faqs": [
+        {
+          "q": "How is e-commerce SEO different from regular SEO?",
+          "a": "It focuses on category architecture, faceted navigation, product schema and inventory-aware indexing — challenges unique to stores."
+        },
+        {
+          "q": "Can you handle large catalogues?",
+          "a": "Yes — we prioritise by revenue potential so the biggest wins land first."
+        },
+        {
+          "q": "Do you work on Shopify and WooCommerce?",
+          "a": "Yes, both — including technical constraints specific to each platform."
+        },
+        {
+          "q": "How do you measure success?",
+          "a": "Non-brand organic traffic and, more importantly, organic revenue — not just rankings."
+        }
+      ],
+      "related": [
+        "ecommerce-solutions/ecommerce-website-development",
+        "ecommerce-solutions/ecommerce-cro",
+        "seo-services/comprehensive-seo",
+        "seo-services/technical-seo-audit"
+      ],
+      "metaTitle": "E-commerce SEO Services | Product & Category SEO | Websoftrix",
+      "metaDescription": "E-commerce SEO: category architecture, product page optimisation, faceted navigation control and product schema. Rank and convert in shopping searches.",
+      "keywords": [
+        "ecommerce seo",
+        "shopify seo",
+        "product page seo"
+      ],
+      "demo_key": "service:seo-services/ecommerce-seo",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "aeo-geo",
+      "category": "ai-search-optimization",
+      "title": "AI Search Optimization — AEO & GEO",
+      "shortTitle": "AEO & GEO",
+      "tagline": "Prepare your brand to be understood, trusted and cited by AI answer engines.",
+      "heroDescription": "Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) structure your content, entities and authority for AI-assisted search — Google AI Overviews, ChatGPT, Perplexity and beyond. This complements traditional SEO; it does not guarantee AI citations or rankings, and we will never claim otherwise.",
+      "audience": "Brands that want to be visible wherever customers now ask questions — including AI assistants — and want a credible, non-hype approach.",
+      "problems": [
+        "AI assistants answer your competitors' questions but never mention your brand.",
+        "Your content is written for keywords, not for the conversational questions buyers actually ask.",
+        "Structured data is missing or inconsistent, so AI systems can't confidently understand your business.",
+        "Agencies are selling 'AI citation guarantees' — you want a strategy grounded in reality."
+      ],
+      "deliverables": [
+        {
+          "title": "AI visibility baseline",
+          "description": "How your brand currently appears (or doesn't) across major AI search experiences."
+        },
+        {
+          "title": "Entity & knowledge graph work",
+          "description": "Consistent brand entities across the web so AI systems can identify you accurately."
+        },
+        {
+          "title": "Structured data programme",
+          "description": "Schema that describes your services, products, reviews and FAQs machine-readably."
+        },
+        {
+          "title": "Conversational content",
+          "description": "FAQ and how-to content written the way people actually ask AI."
+        },
+        {
+          "title": "Content optimisation for AI",
+          "description": "Existing content restructured for clarity, directness and citability."
+        },
+        {
+          "title": "Visibility monitoring",
+          "description": "Ongoing tracking of brand presence across AI search experiences."
+        }
+      ],
+      "process": [
+        {
+          "title": "Baseline",
+          "description": "We measure your current AI search visibility and identify the gaps."
+        },
+        {
+          "title": "Structure",
+          "description": "Entities, schema and site architecture aligned for machine understanding."
+        },
+        {
+          "title": "Content",
+          "description": "Conversational, citable content published across priority topics."
+        },
+        {
+          "title": "Monitor",
+          "description": "Visibility tracked and strategy refined as AI search evolves."
+        }
+      ],
+      "caseStudy": {
+        "title": "B2B software firm — AI visibility programme",
+        "description": "A B2B software firm built entity consistency, FAQ content and structured data across its site and profiles.",
+        "result": "Brand mentions in AI answers for target questions up from near-zero to consistent presence",
+        "metric": "0 → consistent"
+      },
+      "testimonial": {
+        "quote": "Websoftrix was refreshingly honest — no guarantees, just solid fundamentals. Our brand now shows up in AI answers for the questions our buyers ask.",
+        "name": "Nina Alvarez",
+        "role": "VP Marketing, B2B Software"
+      },
+      "faqs": [
+        {
+          "q": "What is the difference between AEO and GEO?",
+          "a": "AEO optimises for direct answers in answer engines; GEO optimises for visibility and citation within generative AI responses. In practice they overlap heavily — we deliver both as one programme."
+        },
+        {
+          "q": "Can you guarantee we'll be cited by ChatGPT or AI Overviews?",
+          "a": "No — and you should be sceptical of anyone who does. AI citations depend on factors no agency controls. We build the fundamentals that make citation more likely and measure progress honestly."
+        },
+        {
+          "q": "Does AEO/GEO replace traditional SEO?",
+          "a": "No. It complements it. The same foundations — technical health, quality content, authority — drive both. AEO/GEO layers conversational and entity optimisation on top."
+        },
+        {
+          "q": "How long does it take to see results?",
+          "a": "Baseline improvements typically appear within 2–4 months. AI search is evolving fast, so we monitor and adapt continuously."
+        }
+      ],
+      "related": [
+        "seo-services/comprehensive-seo",
+        "seo-services/technical-seo-audit",
+        "content-marketing/seo-content-writing",
+        "content-marketing/conversion-copywriting"
+      ],
+      "metaTitle": "AI Search Optimization, AEO & GEO Services | Websoftrix",
+      "metaDescription": "AEO & GEO services for AI-assisted search: entity SEO, structured data and conversational content. Complements traditional SEO — no citation guarantees, just fundamentals.",
+      "keywords": [
+        "aeo services",
+        "geo services",
+        "ai search optimization",
+        "answer engine optimization"
+      ],
+      "demo_key": "service:ai-search-optimization/aeo-geo",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "google-ads",
+      "category": "digital-marketing",
+      "title": "Google Ads Management",
+      "shortTitle": "Google Ads",
+      "tagline": "Search advertising where every click is accountable to revenue.",
+      "heroDescription": "Google Ads campaigns built on intent, not guesswork: tightly themed ad groups, message-matched landing pages and conversion tracking that shows exactly what each pound returns.",
+      "audience": "Businesses with high-intent demand who want paid search that proves its return — or who are wasting spend on poorly structured campaigns.",
+      "problems": [
+        "Ad spend is growing but enquiries aren't — targeting is too broad.",
+        "Clicks land on generic pages that don't match the ad promise.",
+        "Conversion tracking is broken, so nobody knows what's working.",
+        "Competitors bid up your keywords while your quality scores lag."
+      ],
+      "deliverables": [
+        {
+          "title": "Campaign architecture",
+          "description": "Tightly themed campaigns mapped to buyer intent and margin."
+        },
+        {
+          "title": "Keyword & audience strategy",
+          "description": "Search term research with negative keyword discipline."
+        },
+        {
+          "title": "Ad copy & extensions",
+          "description": "Compelling ads with assets that maximise click-through and quality score."
+        },
+        {
+          "title": "Landing page alignment",
+          "description": "Message-matched pages (see Landing Page Design) for conversion."
+        },
+        {
+          "title": "Conversion tracking",
+          "description": "Enhanced conversions and offline import so reporting is trustworthy."
+        },
+        {
+          "title": "Weekly optimisation",
+          "description": "Bid, budget and search-term management with transparent reporting."
+        }
+      ],
+      "process": [
+        {
+          "title": "Audit",
+          "description": "Account review: structure, tracking, waste and opportunity."
+        },
+        {
+          "title": "Rebuild",
+          "description": "Campaigns restructured around intent with proper tracking."
+        },
+        {
+          "title": "Optimise",
+          "description": "Weekly optimisation cycles driven by conversion data."
+        },
+        {
+          "title": "Scale",
+          "description": "Budget shifted to winners; new tests run continuously."
+        }
+      ],
+      "caseStudy": {
+        "title": "Home services company — Google Ads rebuild",
+        "description": "A home services company spending £8k/month with a 1.2% conversion rate rebuilt campaigns around intent and landing pages.",
+        "result": "Cost per lead down 43%; lead volume up 2.1×",
+        "metric": "-43% CPL"
+      },
+      "testimonial": {
+        "quote": "Websoftrix rebuilt our Google Ads from scratch. Same budget, more than double the leads — and we can finally see what each campaign returns.",
+        "name": "Chris Donovan",
+        "role": "Owner, Home Services"
+      },
+      "faqs": [
+        {
+          "q": "What budget do we need to start?",
+          "a": "Most clients start at £2,000–£5,000/month. We'll advise honestly on the minimum viable budget for your market."
+        },
+        {
+          "q": "Do you manage the ad spend or just the campaigns?",
+          "a": "We manage campaigns end-to-end; ad spend is paid directly to Google from your account — full transparency."
+        },
+        {
+          "q": "How quickly will we see results?",
+          "a": "Campaigns launch within 2 weeks; optimisation wins typically compound over 4–8 weeks."
+        },
+        {
+          "q": "Can you fix our existing account?",
+          "a": "Yes — most engagements start with an audit and rebuild of underperforming accounts."
+        }
+      ],
+      "related": [
+        "digital-marketing/meta-ads",
+        "digital-marketing/ppc-lead-generation",
+        "web-design-development/landing-page-design",
+        "ecommerce-solutions/ecommerce-cro"
+      ],
+      "metaTitle": "Google Ads Management Services | PPC Agency | Websoftrix",
+      "metaDescription": "Google Ads management: intent-based campaigns, message-matched landing pages and trustworthy conversion tracking. Paid search accountable to revenue.",
+      "keywords": [
+        "google ads management",
+        "ppc management",
+        "google ads agency"
+      ],
+      "demo_key": "service:digital-marketing/google-ads",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "meta-ads",
+      "category": "digital-marketing",
+      "title": "Meta Ads Management",
+      "shortTitle": "Meta Ads",
+      "tagline": "Facebook & Instagram advertising that builds demand — and captures it.",
+      "heroDescription": "Full-funnel Meta advertising: creative-led prospecting, retargeting that recovers lost interest, and Advantage+ structures tested against your unit economics.",
+      "audience": "Consumer brands and local businesses that need to create demand on social platforms, not just harvest it.",
+      "problems": [
+        "Boosted posts are your entire Meta strategy — and they don't convert.",
+        "Creative is an afterthought, so CPMs climb and CTRs fall.",
+        "Retargeting is missing, so warm audiences never see a second message.",
+        "Attribution is guesswork — nobody knows what Meta actually drives."
+      ],
+      "deliverables": [
+        {
+          "title": "Funnel strategy",
+          "description": "Prospecting, retargeting and retention layers with clear roles."
+        },
+        {
+          "title": "Creative production",
+          "description": "Ad creative concepts, copy and formats tested systematically."
+        },
+        {
+          "title": "Audience strategy",
+          "description": "Broad, interest and lookalike audiences built from your best customers."
+        },
+        {
+          "title": "Retargeting flows",
+          "description": "Website, video-view and engagement retargeting that recovers revenue."
+        },
+        {
+          "title": "Pixel & CAPI setup",
+          "description": "Server-side tracking for accurate attribution."
+        },
+        {
+          "title": "Creative testing roadmap",
+          "description": "Structured creative tests so winners scale and losers stop early."
+        }
+      ],
+      "process": [
+        {
+          "title": "Strategy",
+          "description": "Funnel design, audience mapping and creative briefs."
+        },
+        {
+          "title": "Launch",
+          "description": "Campaigns live with tracking verified end-to-end."
+        },
+        {
+          "title": "Test",
+          "description": "Creative and audience tests run on a weekly cadence."
+        },
+        {
+          "title": "Scale",
+          "description": "Budget concentrated on proven winners; learnings documented."
+        }
+      ],
+      "caseStudy": {
+        "title": "D2C skincare brand — Meta funnel rebuild",
+        "description": "A skincare brand replaced boosted posts with a full-funnel Meta structure and creative testing programme.",
+        "result": "ROAS up from 1.4 to 3.6 in 90 days",
+        "metric": "3.6× ROAS"
+      },
+      "testimonial": {
+        "quote": "Websoftrix treats creative as the strategy, not an afterthought. Our ROAS transformation came from the testing discipline.",
+        "name": "Maya Singh",
+        "role": "Founder, Skincare Brand"
+      },
+      "faqs": [
+        {
+          "q": "What budget do we need for Meta Ads?",
+          "a": "Most brands start at £1,500–£4,000/month. Creative quality matters more than budget at the start."
+        },
+        {
+          "q": "Do you create the ad creative?",
+          "a": "Yes — concepts, copy and design direction. We can also work with your in-house creative team."
+        },
+        {
+          "q": "How do you measure performance?",
+          "a": "Blended ROAS, CAC and incrementality checks — not just platform-reported numbers."
+        },
+        {
+          "q": "Can Meta Ads work for B2B?",
+          "a": "Yes, for considered purchases and lead generation, with the right funnel and offer."
+        }
+      ],
+      "related": [
+        "digital-marketing/google-ads",
+        "digital-marketing/ppc-lead-generation",
+        "social-media-marketing/social-media-management",
+        "branding-design/brand-identity"
+      ],
+      "metaTitle": "Meta Ads Management | Facebook & Instagram Advertising | Websoftrix",
+      "metaDescription": "Meta Ads management: full-funnel Facebook & Instagram campaigns, creative testing and retargeting. Demand creation measured by ROAS and CAC.",
+      "keywords": [
+        "meta ads management",
+        "facebook ads agency",
+        "instagram advertising"
+      ],
+      "demo_key": "service:digital-marketing/meta-ads",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "ppc-lead-generation",
+      "category": "digital-marketing",
+      "title": "PPC & Lead Generation Campaigns",
+      "shortTitle": "PPC & Lead Generation",
+      "tagline": "Full-funnel paid campaigns engineered to fill your pipeline with qualified leads.",
+      "heroDescription": "PPC strategy across Google, Meta and display, unified by lead quality: campaigns optimised for sales-accepted leads, not just cheap form fills.",
+      "audience": "B2B and high-value B2C businesses whose pipeline depends on consistent, qualified enquiries.",
+      "problems": [
+        "Campaigns generate volume but sales rejects the leads as unqualified.",
+        "Channels work in silos — no coherent funnel from awareness to booking.",
+        "Landing pages and offers don't match the intent paid media creates.",
+        "Nobody can say what a qualified lead actually costs."
+      ],
+      "deliverables": [
+        {
+          "title": "Funnel & offer strategy",
+          "description": "Channel roles, offers and lead magnets mapped to your sales process."
+        },
+        {
+          "title": "Multi-channel campaigns",
+          "description": "Google, Meta and display coordinated as one system."
+        },
+        {
+          "title": "Lead qualification",
+          "description": "Scoring and routing so sales only sees qualified opportunities."
+        },
+        {
+          "title": "CRM integration",
+          "description": "Leads flow into your CRM with source attribution intact."
+        },
+        {
+          "title": "Landing page CRO",
+          "description": "Pages optimised for lead quality, not just volume."
+        },
+        {
+          "title": "Pipeline reporting",
+          "description": "Cost per qualified lead and per closed deal — the metrics that matter."
+        }
+      ],
+      "process": [
+        {
+          "title": "Define",
+          "description": "ICP, offer and lead quality criteria agreed with sales."
+        },
+        {
+          "title": "Build",
+          "description": "Campaigns, pages and CRM flows launched as one system."
+        },
+        {
+          "title": "Optimise",
+          "description": "Weekly optimisation against qualified-lead cost."
+        },
+        {
+          "title": "Scale",
+          "description": "Budget follows quality; channels expanded on evidence."
+        }
+      ],
+      "caseStudy": {
+        "title": "B2B consultancy — lead generation programme",
+        "description": "A consultancy's paid campaigns generated volume sales rejected. We rebuilt around lead quality with CRM feedback loops.",
+        "result": "Qualified leads up 2.4×; cost per qualified lead down 38%",
+        "metric": "2.4× qualified"
+      },
+      "testimonial": {
+        "quote": "For the first time, marketing and sales agree on what a good lead looks like. The pipeline quality transformed our quarter.",
+        "name": "Andrew Cole",
+        "role": "Sales Director, Consultancy"
+      },
+      "faqs": [
+        {
+          "q": "How do you define a 'qualified lead'?",
+          "a": "With your sales team — fit criteria, intent signals and scoring agreed before campaigns launch."
+        },
+        {
+          "q": "Which channels do you manage?",
+          "a": "Google Ads, Meta Ads, display and remarketing — coordinated as one funnel."
+        },
+        {
+          "q": "Can you integrate with our CRM?",
+          "a": "Yes — HubSpot, Salesforce, Pipedrive and custom CRMs via API."
+        },
+        {
+          "q": "What's a realistic timeline?",
+          "a": "Campaigns live in 2–3 weeks; lead quality improvements typically show within 6–8 weeks."
+        }
+      ],
+      "related": [
+        "digital-marketing/google-ads",
+        "digital-marketing/meta-ads",
+        "web-design-development/landing-page-design",
+        "custom-development/crm-automation"
+      ],
+      "metaTitle": "PPC & Lead Generation Services | Websoftrix",
+      "metaDescription": "PPC lead generation: multi-channel campaigns optimised for qualified leads and pipeline. Cost per qualified lead, reported transparently.",
+      "keywords": [
+        "ppc lead generation",
+        "lead generation agency",
+        "paid media management"
+      ],
+      "demo_key": "service:digital-marketing/ppc-lead-generation",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "seo-content-writing",
+      "category": "content-marketing",
+      "title": "SEO Content Writing",
+      "shortTitle": "SEO Content Writing",
+      "tagline": "Content that ranks because it genuinely answers the question.",
+      "heroDescription": "SEO blog writing and content strategy built on search intent: every article mapped to a real question, written by specialists, and structured to earn featured snippets and rankings.",
+      "audience": "Businesses publishing content that nobody finds — or not publishing at all while competitors capture their searches.",
+      "problems": [
+        "Blog posts rank on page 5 because they were written for keywords, not questions.",
+        "Content is published inconsistently with no strategy behind it.",
+        "Existing articles are outdated and losing rankings to fresher competitors.",
+        "Writers don't understand your industry, so content sounds generic."
+      ],
+      "deliverables": [
+        {
+          "title": "Keyword & intent research",
+          "description": "Every topic mapped to search demand and buyer intent."
+        },
+        {
+          "title": "Content strategy & calendar",
+          "description": "Editorial plan sequenced by impact and funnel stage."
+        },
+        {
+          "title": "Specialist writing",
+          "description": "Articles written by writers who understand your sector."
+        },
+        {
+          "title": "On-page optimisation",
+          "description": "Structure, internal links and schema that help content rank."
+        },
+        {
+          "title": "Content refreshes",
+          "description": "Existing content updated to reclaim lost rankings."
+        },
+        {
+          "title": "Performance reporting",
+          "description": "Rankings and traffic per article — see what's working."
+        }
+      ],
+      "process": [
+        {
+          "title": "Research",
+          "description": "Keyword, competitor and intent analysis for your market."
+        },
+        {
+          "title": "Plan",
+          "description": "Editorial calendar agreed with topics sequenced by opportunity."
+        },
+        {
+          "title": "Write & optimise",
+          "description": "Drafts reviewed by you, then published with on-page SEO."
+        },
+        {
+          "title": "Refresh",
+          "description": "Quarterly updates keep content ranking as competitors publish."
+        }
+      ],
+      "caseStudy": {
+        "title": "Legal services firm — SEO content programme",
+        "description": "A legal firm with an inactive blog built a 6-month content programme targeting high-intent practice-area searches.",
+        "result": "Organic traffic up 187%; 14 articles ranking top-3",
+        "metric": "+187% traffic"
+      },
+      "testimonial": {
+        "quote": "Websoftrix writes like they work in our industry. The content ranks, and more importantly, it brings in the right clients.",
+        "name": "Katherine Boyd",
+        "role": "Partner, Legal Firm"
+      },
+      "faqs": [
+        {
+          "q": "How many articles do we need per month?",
+          "a": "Most clients start with 4–8 articles monthly. Quality and intent-matching matter more than volume."
+        },
+        {
+          "q": "Do you write in our industry's voice?",
+          "a": "Yes — our writers specialise by sector, and every draft goes through your review."
+        },
+        {
+          "q": "Can you refresh our existing content?",
+          "a": "Yes — content audits and refreshes are a core part of the service."
+        },
+        {
+          "q": "Do you handle publishing?",
+          "a": "Yes — we publish directly to your CMS with on-page SEO applied."
+        }
+      ],
+      "related": [
+        "seo-services/comprehensive-seo",
+        "content-marketing/conversion-copywriting",
+        "ai-search-optimization/aeo-geo",
+        "seo-services/local-seo"
+      ],
+      "metaTitle": "SEO Content Writing Services | Websoftrix",
+      "metaDescription": "SEO content writing: intent-mapped articles, editorial calendars and content refreshes. Content that ranks because it answers the question.",
+      "keywords": [
+        "seo content writing",
+        "seo blog writing",
+        "content marketing services"
+      ],
+      "demo_key": "service:content-marketing/seo-content-writing",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "conversion-copywriting",
+      "category": "content-marketing",
+      "title": "Conversion Copywriting",
+      "shortTitle": "Conversion Copywriting",
+      "tagline": "Website copy that turns readers into enquiries — without sounding salesy.",
+      "heroDescription": "Conversion-focused copy for websites, service pages and landing pages: voice-of-customer research, objection handling and CTAs that feel like help, not pressure.",
+      "audience": "Businesses whose website copy is generic, outdated, or written by committee — and costing them conversions.",
+      "problems": [
+        "Headlines describe features; buyers care about outcomes.",
+        "Service pages read like brochures from 2015 — no proof, no urgency, no clarity.",
+        "Copy was written by whoever had time, not by someone who understands buyers.",
+        "Visitors can't tell what you do, who it's for, or why they should choose you."
+      ],
+      "deliverables": [
+        {
+          "title": "Voice-of-customer research",
+          "description": "Reviews, sales calls and competitor copy mined for your buyers' language."
+        },
+        {
+          "title": "Messaging framework",
+          "description": "Positioning, value props and proof points agreed before writing."
+        },
+        {
+          "title": "Service & landing page copy",
+          "description": "Pages written to guide readers to enquiry."
+        },
+        {
+          "title": "Homepage & about copy",
+          "description": "Clarity and credibility in the first five seconds."
+        },
+        {
+          "title": "CTA & microcopy",
+          "description": "Buttons, forms and error messages that reduce friction."
+        },
+        {
+          "title": "Copy testing support",
+          "description": "Variants for A/B testing where traffic allows."
+        }
+      ],
+      "process": [
+        {
+          "title": "Research",
+          "description": "We interview stakeholders and mine customer language."
+        },
+        {
+          "title": "Framework",
+          "description": "Messaging agreed and documented before a word is written."
+        },
+        {
+          "title": "Write",
+          "description": "Drafts delivered in structured review rounds."
+        },
+        {
+          "title": "Refine",
+          "description": "Feedback incorporated; copy published and measured."
+        }
+      ],
+      "caseStudy": {
+        "title": "Professional services — website copy rewrite",
+        "description": "A professional services firm's website copy was rewritten around buyer outcomes with proof-led service pages.",
+        "result": "Enquiry rate up 54% within 60 days of launch",
+        "metric": "+54% enquiries"
+      },
+      "testimonial": {
+        "quote": "Websoftrix found the words our clients use to describe us — words we'd never have written ourselves. The difference is night and day.",
+        "name": "Grace Adeyemi",
+        "role": "Director, Professional Services"
+      },
+      "faqs": [
+        {
+          "q": "How is conversion copywriting different from regular writing?",
+          "a": "Every line is structured around buyer psychology: clarity, proof and objection handling. It's writing engineered to produce enquiries."
+        },
+        {
+          "q": "Will the copy sound like us?",
+          "a": "Yes — we research your voice and write in it. You'll approve tone before full drafts."
+        },
+        {
+          "q": "Do you write for SEO as well?",
+          "a": "Yes — copy is structured for search intent and readability, working with our SEO team."
+        },
+        {
+          "q": "Can you rewrite just one page?",
+          "a": "Absolutely. Many clients start with their homepage or top service page."
+        }
+      ],
+      "related": [
+        "content-marketing/seo-content-writing",
+        "web-design-development/landing-page-design",
+        "web-design-development/custom-website-design",
+        "ai-search-optimization/aeo-geo"
+      ],
+      "metaTitle": "Conversion Copywriting Services | Website Copy That Converts | Websoftrix",
+      "metaDescription": "Conversion copywriting: voice-of-customer research, messaging frameworks and website copy that turns readers into enquiries.",
+      "keywords": [
+        "conversion copywriting",
+        "website copywriting",
+        "copywriting services"
+      ],
+      "demo_key": "service:content-marketing/conversion-copywriting",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "brand-identity",
+      "category": "branding-design",
+      "title": "Brand Identity Design",
+      "shortTitle": "Brand Identity",
+      "tagline": "A complete identity system that makes your brand consistent everywhere.",
+      "heroDescription": "Brand identity design covering logo, colour, typography, imagery and guidelines — a system your whole team can apply consistently across web, print and social.",
+      "audience": "Businesses rebranding, launching, or suffering from inconsistent branding across every touchpoint.",
+      "problems": [
+        "Every designer, freelancer and employee uses different fonts, colours and logos.",
+        "The brand looks dated and doesn't match the quality of the work you deliver.",
+        "No guidelines exist, so consistency depends on memory.",
+        "Marketing materials feel disconnected from the website — and from each other."
+      ],
+      "deliverables": [
+        {
+          "title": "Brand strategy workshop",
+          "description": "Positioning, audience and personality defined before design begins."
+        },
+        {
+          "title": "Logo suite",
+          "description": "Primary, secondary and icon marks with clear usage rules."
+        },
+        {
+          "title": "Colour & typography system",
+          "description": "Accessible palettes and type pairings with usage guidance."
+        },
+        {
+          "title": "Imagery & illustration style",
+          "description": "Art direction rules for photography and graphics."
+        },
+        {
+          "title": "Brand guidelines",
+          "description": "A practical document your team and suppliers actually use."
+        },
+        {
+          "title": "Template pack",
+          "description": "Starter templates for documents, social and presentations."
+        }
+      ],
+      "process": [
+        {
+          "title": "Strategy",
+          "description": "Workshop to define positioning, audience and brand personality."
+        },
+        {
+          "title": "Concepts",
+          "description": "Multiple identity directions presented with rationale."
+        },
+        {
+          "title": "Refine",
+          "description": "Chosen direction developed into a complete system."
+        },
+        {
+          "title": "Guidelines",
+          "description": "Guidelines and templates delivered; team walkthrough included."
+        }
+      ],
+      "caseStudy": {
+        "title": "Fintech startup — full rebrand",
+        "description": "A fintech startup rebranded from a generic identity to a distinctive system across product, web and marketing.",
+        "result": "Investor feedback cited brand as a differentiator in successful raise",
+        "metric": "Series A raised"
+      },
+      "testimonial": {
+        "quote": "Websoftrix gave us an identity that finally matches our ambition. Investors noticed. Customers noticed. Everything feels coherent now.",
+        "name": "Daniel Cho",
+        "role": "CEO, Fintech Startup"
+      },
+      "faqs": [
+        {
+          "q": "How long does a brand identity project take?",
+          "a": "Typically 4–8 weeks depending on scope. Strategy and concepts come first — we never rush to a logo."
+        },
+        {
+          "q": "Do you include a logo?",
+          "a": "Yes — a full logo suite with primary, secondary and icon versions."
+        },
+        {
+          "q": "Will we get brand guidelines?",
+          "a": "Yes — a comprehensive, practical guidelines document plus template pack."
+        },
+        {
+          "q": "Can you apply the brand to our website?",
+          "a": "Yes — website visual identity is part of our web design service and integrates seamlessly."
+        }
+      ],
+      "related": [
+        "branding-design/logo-design",
+        "web-design-development/custom-website-design",
+        "social-media-marketing/social-media-management",
+        "digital-marketing/meta-ads"
+      ],
+      "metaTitle": "Brand Identity Design Services | Websoftrix",
+      "metaDescription": "Brand identity design: strategy, logo suite, colour & typography systems and practical brand guidelines. A distinctive identity across every touchpoint.",
+      "keywords": [
+        "brand identity design",
+        "branding agency",
+        "brand guidelines"
+      ],
+      "demo_key": "service:branding-design/brand-identity",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "logo-design",
+      "category": "branding-design",
+      "title": "Logo Design",
+      "shortTitle": "Logo Design",
+      "tagline": "Marks that are simple, memorable and meaningful — designed to last.",
+      "heroDescription": "Logo design as part of a wider identity: researched, concepted and refined marks that work at favicon size and billboard size, in one colour or full colour.",
+      "audience": "New businesses needing a credible mark, and established brands whose logo no longer reflects them.",
+      "problems": [
+        "The current logo was designed in-house years ago and shows it.",
+        "The logo doesn't work at small sizes — favicons, app icons, social avatars.",
+        "Multiple inconsistent versions of the logo are in circulation.",
+        "The mark looks like a competitor's — no distinctiveness."
+      ],
+      "deliverables": [
+        {
+          "title": "Logo research",
+          "description": "Competitor and category analysis so your mark stands apart."
+        },
+        {
+          "title": "Concept development",
+          "description": "Multiple distinct concepts with strategic rationale."
+        },
+        {
+          "title": "Refined logo suite",
+          "description": "Primary, stacked, icon and monochrome versions."
+        },
+        {
+          "title": "File pack",
+          "description": "Vector and raster files for every use case."
+        },
+        {
+          "title": "Usage guidelines",
+          "description": "Clear space, minimum sizes and misuse examples."
+        },
+        {
+          "title": "Identity integration",
+          "description": "Logo designed to sit within your wider brand system."
+        }
+      ],
+      "process": [
+        {
+          "title": "Brief",
+          "description": "Brand positioning, audience and competitor review."
+        },
+        {
+          "title": "Concepts",
+          "description": "Distinct directions presented for feedback."
+        },
+        {
+          "title": "Refine",
+          "description": "Chosen concept polished across all versions."
+        },
+        {
+          "title": "Deliver",
+          "description": "Full file pack and guidelines handed over."
+        }
+      ],
+      "caseStudy": {
+        "title": "Property group — logo & identity refresh",
+        "description": "A property group refreshed its logo and identity to reflect its move into premium developments.",
+        "result": "New identity rolled out across 40+ touchpoints in 6 weeks",
+        "metric": "40+ touchpoints"
+      },
+      "testimonial": {
+        "quote": "The new logo works everywhere — from site hoardings to app icons. Websoftrix thought about every use case before designing a single mark.",
+        "name": "Sophie Turner",
+        "role": "Marketing Manager, Property Group"
+      },
+      "faqs": [
+        {
+          "q": "How many concepts will we see?",
+          "a": "Typically 3 distinct concepts, each with strategic rationale — quality over quantity."
+        },
+        {
+          "q": "What files do we receive?",
+          "a": "Full vector masters (AI, EPS, SVG) plus PNG/JPG in all versions and colour modes."
+        },
+        {
+          "q": "Can you redesign our existing logo?",
+          "a": "Yes — evolution or revolution, depending on what your brand needs."
+        },
+        {
+          "q": "Do you trademark the logo?",
+          "a": "We advise on trademark considerations and can coordinate with your IP attorney."
+        }
+      ],
+      "related": [
+        "branding-design/brand-identity",
+        "web-design-development/custom-website-design",
+        "social-media-marketing/social-media-management",
+        "content-marketing/conversion-copywriting"
+      ],
+      "metaTitle": "Logo Design Services | Professional Logo Design | Websoftrix",
+      "metaDescription": "Professional logo design: researched concepts, refined logo suites and complete file packs. Marks that work at every size and in every context.",
+      "keywords": [
+        "logo design services",
+        "professional logo design",
+        "logo designer"
+      ],
+      "demo_key": "service:branding-design/logo-design",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "social-media-management",
+      "category": "social-media-marketing",
+      "title": "Social Media Marketing & Management",
+      "shortTitle": "Social Media Management",
+      "tagline": "A consistent, strategic social presence — without the daily grind.",
+      "heroDescription": "Social media strategy, content calendars, design and community management across LinkedIn, Instagram, Facebook and TikTok — reported against business outcomes, not just likes.",
+      "audience": "Businesses that post sporadically, grow slowly, or can't connect social activity to any business result.",
+      "problems": [
+        "Posting is inconsistent — weeks of silence followed by a burst of activity.",
+        "Content is reactive with no strategy, calendar or audience insight.",
+        "Follower growth is flat and engagement is declining.",
+        "Nobody can say what social media contributes to the business."
+      ],
+      "deliverables": [
+        {
+          "title": "Social media strategy",
+          "description": "Platform selection, audience personas and content pillars."
+        },
+        {
+          "title": "Content calendar",
+          "description": "Monthly planning with themes, formats and posting cadence."
+        },
+        {
+          "title": "Content production",
+          "description": "Graphics, copy and short-form video concepts produced for you."
+        },
+        {
+          "title": "Community management",
+          "description": "Comments, messages and engagement handled promptly."
+        },
+        {
+          "title": "Paid social coordination",
+          "description": "Organic and paid working as one system (see Meta Ads)."
+        },
+        {
+          "title": "Monthly reporting",
+          "description": "Growth, engagement and pipeline impact in plain English."
+        }
+      ],
+      "process": [
+        {
+          "title": "Strategy",
+          "description": "Audience research and platform strategy agreed with you."
+        },
+        {
+          "title": "Calendar",
+          "description": "Monthly content plan approved before production."
+        },
+        {
+          "title": "Publish & engage",
+          "description": "Content published and community managed daily."
+        },
+        {
+          "title": "Report",
+          "description": "Monthly performance review with next-month priorities."
+        }
+      ],
+      "caseStudy": {
+        "title": "Hospitality group — social media programme",
+        "description": "A hospitality group with dormant accounts built a 6-month programme across Instagram and LinkedIn.",
+        "result": "Followers up 3×; direct booking enquiries from social up 47%",
+        "metric": "+47% enquiries"
+      },
+      "testimonial": {
+        "quote": "Websoftrix turned our social channels from an afterthought into a real booking channel. The calendar system alone saved us hours every week.",
+        "name": "Isabella Romano",
+        "role": "General Manager, Hospitality Group"
+      },
+      "faqs": [
+        {
+          "q": "Which platforms do you manage?",
+          "a": "LinkedIn, Instagram, Facebook, TikTok and X — we recommend based on where your audience actually is."
+        },
+        {
+          "q": "Do you create the content or just schedule it?",
+          "a": "We create it — graphics, copy and video concepts — then schedule and manage engagement."
+        },
+        {
+          "q": "How do you measure success?",
+          "a": "Audience growth, engagement quality and business outcomes like enquiries and bookings."
+        },
+        {
+          "q": "Can you run paid social too?",
+          "a": "Yes — Meta Ads management integrates with organic for full-funnel social."
+        }
+      ],
+      "related": [
+        "digital-marketing/meta-ads",
+        "branding-design/brand-identity",
+        "content-marketing/seo-content-writing",
+        "digital-marketing/google-ads"
+      ],
+      "metaTitle": "Social Media Marketing & Management Services | Websoftrix",
+      "metaDescription": "Social media strategy, content calendars, production and community management. A consistent presence reported against business outcomes.",
+      "keywords": [
+        "social media management",
+        "social media marketing",
+        "social media agency"
+      ],
+      "demo_key": "service:social-media-marketing/social-media-management",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "speed-optimization",
+      "category": "website-maintenance-support",
+      "title": "Website Speed Optimization",
+      "shortTitle": "Speed Optimization",
+      "tagline": "Sub-2-second loads that improve rankings, conversions and bounce rates.",
+      "heroDescription": "Core Web Vitals optimisation and speed engineering: image pipelines, code delivery, caching, hosting review and template-level fixes that hold up as your site grows.",
+      "audience": "Site owners losing visitors and rankings to slow pages — especially on mobile.",
+      "problems": [
+        "Mobile PageSpeed is in the red and bounce rates prove visitors don't wait.",
+        "Speed fixes were applied once but the site keeps getting slower.",
+        "Images are unoptimised and code delivery is bloated.",
+        "Hosting is the bottleneck nobody has examined."
+      ],
+      "deliverables": [
+        {
+          "title": "Speed audit",
+          "description": "Lab and field data analysis identifying every major bottleneck."
+        },
+        {
+          "title": "Image optimisation",
+          "description": "Modern formats, responsive sizing and lazy loading."
+        },
+        {
+          "title": "Code & delivery optimisation",
+          "description": "Minification, critical CSS and script deferral."
+        },
+        {
+          "title": "Caching & CDN setup",
+          "description": "Server and edge caching configured correctly."
+        },
+        {
+          "title": "Hosting review",
+          "description": "Honest assessment — upgrade only if hosting is truly the limit."
+        },
+        {
+          "title": "CWV monitoring",
+          "description": "Field data tracked so speed gains hold over time."
+        }
+      ],
+      "process": [
+        {
+          "title": "Measure",
+          "description": "Baseline lab and field performance recorded."
+        },
+        {
+          "title": "Fix",
+          "description": "Bottlenecks addressed in impact order."
+        },
+        {
+          "title": "Verify",
+          "description": "Re-measurement confirms gains across key templates."
+        },
+        {
+          "title": "Monitor",
+          "description": "Ongoing CWV tracking catches regressions early."
+        }
+      ],
+      "caseStudy": {
+        "title": "News publisher — speed programme",
+        "description": "A publisher's mobile pages loaded in 6+ seconds. A template-level speed programme rebuilt image and script delivery.",
+        "result": "Mobile load time down to 1.8s; bounce rate down 22%",
+        "metric": "6s → 1.8s"
+      },
+      "testimonial": {
+        "quote": "Websoftrix didn't just speed up the site — they built guardrails so it stays fast. Our editors can't break performance anymore.",
+        "name": "Mark Ellison",
+        "role": "Digital Director, Publisher"
+      },
+      "faqs": [
+        {
+          "q": "What speed scores can you achieve?",
+          "a": "We target Core Web Vitals 'Good' across key templates — typically 90+ PageSpeed on mobile for brochure and e-commerce pages."
+        },
+        {
+          "q": "Will speed improvements help SEO?",
+          "a": "Yes — Core Web Vitals is a ranking factor, and faster pages convert better. Both benefit."
+        },
+        {
+          "q": "Do you need to change our hosting?",
+          "a": "Only if hosting is genuinely the bottleneck. We assess first and recommend honestly."
+        },
+        {
+          "q": "Can you keep the site fast long-term?",
+          "a": "Yes — monitoring and maintenance plans include performance guardrails."
+        }
+      ],
+      "related": [
+        "website-maintenance-support/website-maintenance",
+        "seo-services/technical-seo-audit",
+        "web-design-development/wordpress-development",
+        "website-maintenance-support/wordpress-security"
+      ],
+      "metaTitle": "Website Speed Optimization Services | Core Web Vitals | Websoftrix",
+      "metaDescription": "Website speed optimisation: Core Web Vitals fixes, image pipelines, caching and hosting review. Sub-2-second loads that rank and convert.",
+      "keywords": [
+        "website speed optimization",
+        "core web vitals",
+        "pagespeed optimization"
+      ],
+      "demo_key": "service:website-maintenance-support/speed-optimization",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "wordpress-security",
+      "category": "website-maintenance-support",
+      "title": "WordPress Security Hardening & Malware Cleanup",
+      "shortTitle": "WordPress Security",
+      "tagline": "Compromised-site recovery and hardening we can competently deliver — and verify.",
+      "heroDescription": "Malware investigation, cleanup and security hardening for WordPress sites. We only offer these services where we can competently deliver them: forensic investigation, verified cleanup, and hardening that prevents recurrence. Every cleanup is verified with rescans before handover.",
+      "audience": "WordPress site owners who have been hacked, flagged by Google, or want to prevent the inevitable.",
+      "problems": [
+        "The site is hacked — defaced, redirecting, or sending spam from your domain.",
+        "Google flags the site as unsafe, destroying traffic and trust overnight.",
+        "Backdoors remain after a quick 'cleanup' and the hack returns.",
+        "Security is a plugin nobody configured — updates skipped, users over-privileged."
+      ],
+      "deliverables": [
+        {
+          "title": "Forensic investigation",
+          "description": "Entry point identified — not just symptoms treated."
+        },
+        {
+          "title": "Verified malware cleanup",
+          "description": "Malicious files, users and database entries removed and rescanned."
+        },
+        {
+          "title": "Security hardening",
+          "description": "File permissions, authentication, firewall and update protocols."
+        },
+        {
+          "title": "Blacklist removal support",
+          "description": "Guidance through Google Safe Browsing and blacklist reviews."
+        },
+        {
+          "title": "Backup & recovery",
+          "description": "Clean backup strategy so recovery is always possible."
+        },
+        {
+          "title": "Monitoring setup",
+          "description": "File-change and uptime monitoring with alerting."
+        }
+      ],
+      "process": [
+        {
+          "title": "Investigate",
+          "description": "Site taken offline if needed; entry point and scope determined."
+        },
+        {
+          "title": "Clean",
+          "description": "Malware removed, credentials rotated, database cleaned."
+        },
+        {
+          "title": "Harden",
+          "description": "Configuration hardened to prevent recurrence."
+        },
+        {
+          "title": "Verify",
+          "description": "Independent rescans confirm clean status before relaunch."
+        }
+      ],
+      "caseStudy": {
+        "title": "E-commerce site — emergency malware cleanup",
+        "description": "A WooCommerce store was compromised with checkout skimming code. We investigated, cleaned, hardened and verified within 48 hours.",
+        "result": "Clean rescans confirmed; no customer data affected; hardened against recurrence",
+        "metric": "48h recovery"
+      },
+      "testimonial": {
+        "quote": "Websoftrix found the entry point two previous 'cleanups' missed. They explained everything clearly and verified the site was truly clean.",
+        "name": "Hannah Wright",
+        "role": "Owner, E-commerce Store"
+      },
+      "faqs": [
+        {
+          "q": "How fast can you respond to a hack?",
+          "a": "Emergency cleanups are prioritised — most sites are investigated within 24 hours of enquiry."
+        },
+        {
+          "q": "How do you know the cleanup is complete?",
+          "a": "We identify the entry point, remove all persistence mechanisms, rotate credentials and verify with independent rescans."
+        },
+        {
+          "q": "Can you prevent future hacks?",
+          "a": "Hardening dramatically reduces risk, but no site is 100% immune. Monitoring and updates are essential layers."
+        },
+        {
+          "q": "Do you offer this for non-WordPress sites?",
+          "a": "Our security specialism is WordPress and WooCommerce. For other platforms we'll advise honestly."
+        }
+      ],
+      "related": [
+        "website-maintenance-support/website-maintenance",
+        "website-maintenance-support/speed-optimization",
+        "web-design-development/wordpress-development",
+        "custom-development/wordpress-integrations"
+      ],
+      "metaTitle": "WordPress Security Hardening & Malware Cleanup | Websoftrix",
+      "metaDescription": "WordPress security hardening and malware cleanup: forensic investigation, verified cleanup and hardening that prevents recurrence. Emergency response available.",
+      "keywords": [
+        "wordpress security",
+        "malware cleanup",
+        "hacked wordpress site"
+      ],
+      "demo_key": "service:website-maintenance-support/wordpress-security",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "website-maintenance",
+      "category": "website-maintenance-support",
+      "title": "Website Maintenance & Support",
+      "shortTitle": "Website Maintenance",
+      "tagline": "Updates, backups, monitoring and fixes — handled, so you can focus on business.",
+      "heroDescription": "Ongoing website maintenance: updates, backups, security monitoring, performance checks and small fixes, delivered by the team that understands your site.",
+      "audience": "Businesses whose website is business-critical but who have no in-house technical resource.",
+      "problems": [
+        "Updates are skipped for months because nobody wants to break the site.",
+        "Backups either don't exist or have never been tested.",
+        "Small issues go unfixed for weeks — broken forms, outdated content, errors.",
+        "When something breaks, there's no one to call."
+      ],
+      "deliverables": [
+        {
+          "title": "Update management",
+          "description": "Core, theme and plugin updates tested in staging first."
+        },
+        {
+          "title": "Automated backups",
+          "description": "Daily off-site backups with tested restore procedures."
+        },
+        {
+          "title": "Security monitoring",
+          "description": "Malware scanning and file-change alerts."
+        },
+        {
+          "title": "Performance checks",
+          "description": "Monthly speed and uptime reporting."
+        },
+        {
+          "title": "Small fixes & tweaks",
+          "description": "Content updates, form fixes and minor changes included."
+        },
+        {
+          "title": "Priority support",
+          "description": "Same-day response for urgent issues on higher plans."
+        }
+      ],
+      "process": [
+        {
+          "title": "Onboard",
+          "description": "Site audit, backup verification and monitoring setup."
+        },
+        {
+          "title": "Maintain",
+          "description": "Scheduled updates and checks with monthly reporting."
+        },
+        {
+          "title": "Support",
+          "description": "Fixes and tweaks handled via a simple request process."
+        },
+        {
+          "title": "Review",
+          "description": "Quarterly review of site health and improvement opportunities."
+        }
+      ],
+      "caseStudy": {
+        "title": "Charity website — maintenance programme",
+        "description": "A charity's WordPress site was outdated and unbacked-up. A maintenance programme brought everything current and monitored.",
+        "result": "Zero downtime in 18 months; updates never break the site",
+        "metric": "0 downtime"
+      },
+      "testimonial": {
+        "quote": "Websoftrix maintains our site so we don't have to think about it. When we need changes, they're done quickly and properly.",
+        "name": "Rebecca Foster",
+        "role": "Communications Lead, Charity"
+      },
+      "faqs": [
+        {
+          "q": "What's included in a maintenance plan?",
+          "a": "Updates, backups, monitoring, performance checks and a monthly allowance of small fixes. Plans scale with your site's needs."
+        },
+        {
+          "q": "Do you maintain sites you didn't build?",
+          "a": "Yes — after an initial audit to establish a safe baseline."
+        },
+        {
+          "q": "What if something breaks urgently?",
+          "a": "Higher plans include same-day emergency response. Backups mean recovery is always possible."
+        },
+        {
+          "q": "Can we cancel anytime?",
+          "a": "Yes — plans are rolling monthly with no lock-in."
+        }
+      ],
+      "related": [
+        "website-maintenance-support/wordpress-security",
+        "website-maintenance-support/speed-optimization",
+        "web-design-development/wordpress-development",
+        "seo-services/technical-seo-audit"
+      ],
+      "metaTitle": "Website Maintenance & Support Services | Websoftrix",
+      "metaDescription": "Website maintenance: updates, backups, security monitoring and small fixes handled by experts. Your site stays fast, secure and working — always.",
+      "keywords": [
+        "website maintenance services",
+        "wordpress maintenance",
+        "website support"
+      ],
+      "demo_key": "service:website-maintenance-support/website-maintenance",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "wordpress-integrations",
+      "category": "custom-development",
+      "title": "WordPress API Integrations",
+      "shortTitle": "WordPress Integrations",
+      "tagline": "WordPress connected to the tools your business runs on.",
+      "heroDescription": "Custom WordPress functionality and API integrations: booking systems, member areas, directories, feeds and third-party platforms — built cleanly and maintained properly.",
+      "audience": "Businesses whose WordPress site needs to do more than publish pages.",
+      "problems": [
+        "Manual data entry between the website and other systems wastes hours weekly.",
+        "The functionality you need doesn't exist as a plugin — or existing plugins conflict.",
+        "Booking, membership or directory features are bolted on and fragile.",
+        "Developers quote for custom work without understanding your business process."
+      ],
+      "deliverables": [
+        {
+          "title": "Custom functionality",
+          "description": "Bespoke features built to your exact business process."
+        },
+        {
+          "title": "REST & webhook integrations",
+          "description": "Real-time data sync with third-party platforms."
+        },
+        {
+          "title": "Booking & membership systems",
+          "description": "Appointments, subscriptions and member areas."
+        },
+        {
+          "title": "Directory & listing features",
+          "description": "Searchable, filterable listings with frontend submission."
+        },
+        {
+          "title": "Custom forms & lead capture",
+          "description": "Multi-step forms routed to your CRM and workflows."
+        },
+        {
+          "title": "Documentation & support",
+          "description": "Admin documentation and ongoing maintenance options."
+        }
+      ],
+      "process": [
+        {
+          "title": "Scope",
+          "description": "Business process mapped; build vs. buy decision made honestly."
+        },
+        {
+          "title": "Build",
+          "description": "Custom development in staging with weekly reviews."
+        },
+        {
+          "title": "Integrate",
+          "description": "Third-party connections tested end-to-end."
+        },
+        {
+          "title": "Launch",
+          "description": "Deployment with monitoring and admin training."
+        }
+      ],
+      "caseStudy": {
+        "title": "Training provider — booking integration",
+        "description": "A training provider integrated its booking system with WordPress so course availability and enrolments sync in real time.",
+        "result": "Manual enrolment admin cut by 12 hours per week",
+        "metric": "-12 hrs/week"
+      },
+      "testimonial": {
+        "quote": "Websoftrix understood our enrolment process before writing a line of code. The integration just works — and our admin team got their week back.",
+        "name": "Paul Mercer",
+        "role": "Operations Director, Training Provider"
+      },
+      "faqs": [
+        {
+          "q": "When is custom development better than a plugin?",
+          "a": "When no plugin fits your process, when plugins conflict, or when plugin bloat hurts performance. We assess honestly first."
+        },
+        {
+          "q": "Which platforms can you integrate with?",
+          "a": "Any platform with an API — CRMs, booking systems, ERPs, payment providers and more."
+        },
+        {
+          "q": "Will custom code be maintained?",
+          "a": "Yes — we document everything and offer maintenance plans for custom builds."
+        },
+        {
+          "q": "How do you scope custom projects?",
+          "a": "Fixed-scope proposals after a discovery session — no open-ended hourly billing."
+        }
+      ],
+      "related": [
+        "custom-development/crm-automation",
+        "web-design-development/wordpress-development",
+        "website-maintenance-support/website-maintenance",
+        "website-maintenance-support/wordpress-security"
+      ],
+      "metaTitle": "Custom WordPress Development & API Integrations | Websoftrix",
+      "metaDescription": "Custom WordPress functionality and API integrations: bookings, directories, CRM sync and third-party platforms. WordPress that works with your business.",
+      "keywords": [
+        "custom wordpress development",
+        "wordpress api integration",
+        "wordpress plugin development"
+      ],
+      "demo_key": "service:custom-development/wordpress-integrations",
+      "verification": "source_demo_unverified_case_study"
+    },
+    {
+      "slug": "crm-automation",
+      "category": "custom-development",
+      "title": "CRM & Workflow Automation",
+      "shortTitle": "CRM & Automation",
+      "tagline": "Leads, bookings and follow-ups that flow automatically — no manual chasing.",
+      "heroDescription": "CRM integration and workflow automation: enquiry routing, follow-up sequences, booking confirmations and dashboards that give you visibility over every opportunity.",
+      "audience": "Businesses losing leads to slow follow-up, manual data entry and disconnected systems.",
+      "problems": [
+        "Enquiries sit in an inbox for days before anyone follows up.",
+        "Leads are manually typed into the CRM — with typos and delays.",
+        "No visibility over which marketing actually produces closed deals.",
+        "Follow-up depends on memory, and opportunities slip through."
+      ],
+      "deliverables": [
+        {
+          "title": "CRM integration",
+          "description": "HubSpot, Salesforce, Pipedrive or custom CRM connected to your site."
+        },
+        {
+          "title": "Lead routing & scoring",
+          "description": "Enquiries routed to the right person with priority scoring."
+        },
+        {
+          "title": "Automated follow-up",
+          "description": "Email and SMS sequences that respond in minutes, not days."
+        },
+        {
+          "title": "Booking automation",
+          "description": "Calendar sync, reminders and no-show reduction."
+        },
+        {
+          "title": "Marketing automation",
+          "description": "Nurture flows for leads not yet ready to buy."
+        },
+        {
+          "title": "Business dashboards",
+          "description": "Pipeline and marketing performance in one view."
+        }
+      ],
+      "process": [
+        {
+          "title": "Map",
+          "description": "Current lead journey mapped; automation opportunities identified."
+        },
+        {
+          "title": "Build",
+          "description": "Integrations and automations configured in staging."
+        },
+        {
+          "title": "Test",
+          "description": "End-to-end testing with real lead scenarios."
+        },
+        {
+          "title": "Optimise",
+          "description": "Response rates and conversion tracked; flows refined."
+        }
+      ],
+      "caseStudy": {
+        "title": "Estate agency — CRM automation",
+        "description": "An estate agency automated enquiry routing and follow-up across 4 offices with CRM integration.",
+        "result": "Average first response time down from 2 days to 4 minutes",
+        "metric": "2 days → 4 min"
+      },
+      "testimonial": {
+        "quote": "Speed to lead transformed our conversion. Websoftrix automated what our team used to do manually — and did it better.",
+        "name": "Victoria Lane",
+        "role": "Director, Estate Agency"
+      },
+      "faqs": [
+        {
+          "q": "Which CRMs do you work with?",
+          "a": "HubSpot, Salesforce, Pipedrive, Zoho and custom systems via API."
+        },
+        {
+          "q": "Will automation replace our sales team?",
+          "a": "No — it ensures every lead gets a fast, consistent response so your team can focus on conversations."
+        },
+        {
+          "q": "How long does implementation take?",
+          "a": "Most CRM integrations go live in 2–4 weeks depending on complexity."
+        },
+        {
+          "q": "Can you automate our booking process?",
+          "a": "Yes — calendar sync, reminders and follow-up sequences included."
+        }
+      ],
+      "related": [
+        "custom-development/wordpress-integrations",
+        "digital-marketing/ppc-lead-generation",
+        "web-design-development/landing-page-design",
+        "content-marketing/conversion-copywriting"
+      ],
+      "metaTitle": "CRM Integration & Workflow Automation Services | Websoftrix",
+      "metaDescription": "CRM integration and workflow automation: lead routing, follow-up sequences, booking automation and dashboards. No lead left waiting.",
+      "keywords": [
+        "crm integration",
+        "workflow automation",
+        "marketing automation"
+      ],
+      "demo_key": "service:custom-development/crm-automation",
+      "verification": "source_demo_unverified_case_study"
+    }
+  ],
+  "projects": [
+    {
+      "id": "aura-luxe",
+      "category": "ecommerce",
+      "categoryLabel": "D2C Luxury E-Commerce",
+      "title": "Aura Luxe — Global Headless Flagship & Mobile Commerce",
+      "tagline": "A high-velocity headless commerce platform engineered on Shopify Plus and Next.js 16 with a bespoke 3D WebGL product customizer and sub-second global checkout.",
+      "client": "Aura Luxe Paris & New York",
+      "year": "2026",
+      "metric": "+148% Mobile Conversions",
+      "metricDetail": "$18.4M Annual GMV Scaled across 14 currencies",
+      "speedScore": "0.62s Mobile LCP",
+      "honors": "Awwwards Site of the Day · Top 1% Mobile Checkout Speed",
+      "techStack": [
+        "Next.js 16",
+        "Shopify Plus GraphQL",
+        "Stripe Elements",
+        "Tailwind CSS"
+      ],
+      "deliverables": [
+        "Headless storefront with instant page transitions",
+        "Interactive product variant customizer",
+        "Dynamic geo-targeted currency & tax engine",
+        "Conversion-engineered 1-tap checkout"
+      ],
+      "image": "assets/images/projects/aura-luxe.png",
+      "alt": "Original concept artwork for the source demo project aura-luxe; not a client screenshot",
+      "serviceInquirySlug": "E-Commerce Solutions",
+      "demo_key": "project:aura-luxe",
+      "source_image": "/images/projects/aura-luxe-ecommerce.jpg",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "id": "nexaquant",
+      "category": "fintech",
+      "categoryLabel": "B2B Fintech & Enterprise",
+      "title": "NexaQuant — Global Asset Management & Capital Platform",
+      "tagline": "A high-security, ultra-fast enterprise web platform featuring real-time market data telemetry, interactive capital calculators, and automated institutional lead qualification.",
+      "client": "NexaQuant Capital Partners",
+      "year": "2026",
+      "metric": "+84% Enterprise Inbound Pipeline",
+      "metricDetail": "$320M+ New Institutional Assets Allocated",
+      "speedScore": "0.58s Mobile LCP",
+      "honors": "Webby Nominee · 100/100 Core Web Vitals",
+      "techStack": [
+        "React 19 Server Components",
+        "Headless CMS",
+        "Algolia Enterprise",
+        "HubSpot API"
+      ],
+      "deliverables": [
+        "Institutional portal with interactive yield models",
+        "Sub-second global CDN edge routing",
+        "Automated lead enrichment & CRM sync",
+        "Strict SOC-2 and WCAG 2.2 AA accessibility"
+      ],
+      "image": "assets/images/projects/nexaquant.png",
+      "alt": "Original concept artwork for the source demo project nexaquant; not a client screenshot",
+      "serviceInquirySlug": "Custom Website Design",
+      "demo_key": "project:nexaquant",
+      "source_image": "/images/projects/nexaquant-fintech.jpg",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "id": "vitalis-health",
+      "category": "ai-health",
+      "categoryLabel": "AI Healthcare & Clinical Portal",
+      "title": "Vitalis Health — AI Clinical Knowledge & Telehealth Engine",
+      "tagline": "An authority health portal engineered with complete Schema.org knowledge graph architecture, entity-based search optimization, and conversational patient triage workflows.",
+      "client": "Vitalis Health Systems",
+      "year": "2026",
+      "metric": "#1 Citations in Google AI & Perplexity",
+      "metricDetail": "3.4× Inbound Clinical Appointments Booked",
+      "speedScore": "0.74s Mobile LCP",
+      "honors": "AEO & GEO Entity Architecture Benchmark",
+      "techStack": [
+        "Next.js App Router",
+        "Schema.org Graph",
+        "PostgreSQL",
+        "HIPAA Telehealth API"
+      ],
+      "deliverables": [
+        "Entity-first medical knowledge base and symptom guide",
+        "Instant conversational patient scheduling workflow",
+        "Structured FAQ and citation architecture for answer engines",
+        "Doctor directory with real-time slot availability"
+      ],
+      "image": "assets/images/projects/vitalis-health.png",
+      "alt": "Original concept artwork for the source demo project vitalis-health; not a client screenshot",
+      "serviceInquirySlug": "AI Search Optimization",
+      "demo_key": "project:vitalis-health",
+      "source_image": "/images/projects/vitalis-ai-health.jpg",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "id": "kinetic-labs",
+      "category": "saas",
+      "categoryLabel": "Developer Tools & Cloud SaaS",
+      "title": "Kinetic Labs — High-Velocity Cloud DevTools Platform",
+      "tagline": "A developer-first web application featuring responsive dark/light documentation, an interactive component playground, usage-based billing integration, and zero layout shift.",
+      "client": "Kinetic Technologies Inc.",
+      "year": "2026",
+      "metric": "+112% Free-to-Paid Upgrade Rate",
+      "metricDetail": "99.99% Edge Availability across 280 PoPs",
+      "speedScore": "0.48s Mobile LCP",
+      "honors": "Top Developer Experience · FWA of the Day",
+      "techStack": [
+        "Turbopack",
+        "Tailwind CSS",
+        "Stripe Billing Engine",
+        "Edge Middleware"
+      ],
+      "deliverables": [
+        "Live code snippet playground with instant execution",
+        "Developer documentation with full-text search",
+        "Self-service team invitation and API key provisioning",
+        "Comprehensive Core Web Vitals budget enforcement"
+      ],
+      "image": "assets/images/projects/kinetic-labs.png",
+      "alt": "Original concept artwork for the source demo project kinetic-labs; not a client screenshot",
+      "serviceInquirySlug": "Web Application Development",
+      "demo_key": "project:kinetic-labs",
+      "source_image": "/images/projects/kinetic-saas.jpg",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "id": "atelier-mono",
+      "category": "luxury",
+      "categoryLabel": "Architecture & Spatial Design",
+      "title": "Atelier Mono — Luxury Spatial Architecture Portfolio",
+      "tagline": "A visually arresting architectural studio showcase utilizing bespoke editorial typography, inertial smooth scrolling, full-bleed media grids, and dynamic project filtering.",
+      "client": "Atelier Mono Studio London & Milan",
+      "year": "2026",
+      "metric": "+210% Inbound Developer Projects",
+      "metricDetail": "Average commission size increased by 3.2×",
+      "speedScore": "0.82s Mobile LCP",
+      "honors": "Architectural Digest Feature · Minimalist Web Award",
+      "techStack": [
+        "Lenis Smooth Scroll",
+        "Motion Physics",
+        "Next.js 16",
+        "Custom CMS"
+      ],
+      "deliverables": [
+        "Cinematic project case study templates with smooth parallax",
+        "Interactive material swatch and blueprint inspector",
+        "Client presentation mode with private link sharing",
+        "Ultra-crisp responsive photography optimization pipeline"
+      ],
+      "image": "assets/images/projects/atelier-mono.png",
+      "alt": "Original concept artwork for the source demo project atelier-mono; not a client screenshot",
+      "serviceInquirySlug": "Custom Website Design",
+      "demo_key": "project:atelier-mono",
+      "source_image": "https://images.pexels.com/photos/16323586/pexels-photo-16323586.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "id": "valence-electric",
+      "category": "ecommerce",
+      "categoryLabel": "Automotive & Clean Energy",
+      "title": "Valence Electric — Luxury EV Configurator & Dealer Hub",
+      "tagline": "A next-generation electric mobility web portal with interactive vehicle trim customizer, real-time dealership inventory sync, and instant digital financing application.",
+      "client": "Valence Mobility Corp.",
+      "year": "2026",
+      "metric": "4.2× Lead-to-Test-Drive Conversion",
+      "metricDetail": "Over 2.1M configured vehicles generated in Q1",
+      "speedScore": "0.68s Mobile LCP",
+      "honors": "Automotive Digital Excellence Winner",
+      "techStack": [
+        "Next.js",
+        "WebGL Canvas",
+        "Salesforce CRM API",
+        "AWS Lambda Edge"
+      ],
+      "deliverables": [
+        "Interactive 360-degree vehicle exterior & interior customizer",
+        "Live dealership territory locator and test drive scheduler",
+        "Instant financing qualification calculation engine",
+        "Real-time inventory reservation workflow"
+      ],
+      "image": "assets/images/projects/valence-electric.png",
+      "alt": "Original concept artwork for the source demo project valence-electric; not a client screenshot",
+      "serviceInquirySlug": "Custom Development",
+      "demo_key": "project:valence-electric",
+      "source_image": "https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+      "verification": "source_demo_unverified"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "core-web-vitals-optimization-checklist",
+      "title": "The 2026 Core Web Vitals Optimization Checklist for Business Websites",
+      "excerpt": "A practical, engineering-led checklist for hitting green Core Web Vitals on WordPress, Shopify and custom builds — without sacrificing features or design ambition.",
+      "category": "Web Engineering",
+      "author": "Websoftrix Engineering Team",
+      "readMinutes": 8,
+      "metaTitle": "Core Web Vitals Optimization Checklist for 2026 | Websoftrix",
+      "metaDescription": "An engineering-led Core Web Vitals checklist covering LCP, INP and CLS fixes for WordPress, Shopify and custom web platforms.",
+      "publishedAt": "2026-11-18",
+      "body": "Slow pages cost money. Every additional second of mobile load time measurably reduces enquiries, add-to-carts and organic visibility. This is the exact checklist our engineers run before any Websoftrix build goes live.\n\n## Start with field data, not lab scores\nLab tools are useful for debugging, but they do not represent your real users. Pull CrUX field data from PageSpeed Insights and Google Search Console first. Field data tells you which templates actually fail for real devices on real networks.\n\n## Fix Largest Contentful Paint (LCP) first\nLCP is the metric visitors feel most. In practice it almost always comes down to four causes:\n\n- Unoptimised hero imagery or video posters\n- Render-blocking CSS and first-party JavaScript\n- Slow origin response times (TTFB)\n- Client-side rendering delaying the main content\n\nServe responsive images in modern formats, define explicit dimensions to prevent layout shift, defer non-critical scripts, and cache aggressively at the edge.\n\n## Reduce Interaction to Next Paint (INP)\nINP replaced First Input Delay and is far more honest about responsiveness. Long tasks on the main thread are usually the culprit. Break up hydration work, avoid heavy third-party tags on interaction-critical pages, and move analytics to server-side collection where possible.\n\n## Eliminate Cumulative Layout Shift (CLS)\nReserve space for every asset before it loads: set width and height on images, reserve slots for embeds and ad units, and never inject content above existing text after paint.\n\n## Guardrail your performance\nSpeed work that isn't protected will regress. Add performance budgets to your build pipeline, monitor field data monthly, and alert on template-level regressions so new features cannot silently undo your gains. Our speed optimization service includes exactly this kind of ongoing guardrail.",
+      "demo_key": "post:core-web-vitals-optimization-checklist",
+      "category_slug": "web-engineering",
+      "verification": "source_editorial"
+    },
+    {
+      "slug": "aeo-geo-preparing-content-for-ai-search",
+      "title": "AEO & GEO: Preparing Your Content for AI-Assisted Search",
+      "excerpt": "Answer Engine Optimization and Generative Engine Optimization complement traditional SEO. Here's what actually moves the needle — and what no agency can honestly promise.",
+      "category": "SEO & AI Search",
+      "author": "Websoftrix Search Strategy Team",
+      "readMinutes": 7,
+      "metaTitle": "AEO & GEO: Content Strategy for AI-Assisted Search | Websoftrix",
+      "metaDescription": "A grounded guide to Answer Engine Optimization and Generative Engine Optimization: entity clarity, structured data and conversational content.",
+      "publishedAt": "2026-11-04",
+      "body": "Search behaviour is diversifying. Buyers still use Google, but they increasingly ask assistants and AI-powered answer engines to summarise options, compare providers and recommend next steps. AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) describe the work of making your business understandable in that context.\n\n## An honest starting point\nLet's be clear about what is deliverable. No agency can guarantee that ChatGPT, Google AI Overviews or any generative system will cite your brand. Those systems are opaque, evolving and influenced by factors outside anyone's control. Treat any such promise as a red flag.\n\nWhat you can do is remove ambiguity and earn trust — the same fundamentals that power traditional SEO, applied with more structure.\n\n## Build unambiguous entity clarity\nAI systems resolve entities before they answer questions. Make it effortless:\n\n- Consistent organisation name, positioning and service descriptions across your site and profiles\n- Explicit Schema.org markup for Organization, Service, Product and FAQ entities\n- A clearly stated \"who we help, what we do, where we operate\" summary on key pages\n\n## Answer real questions in real language\nMining sales calls, support tickets and reviews reveals the language buyers actually use. Write FAQ and comparison content that answers those questions directly and concisely near the top of the section, then expands with depth and evidence.\n\n## Keep the technical floor solid\nCrawlability, clean HTML semantics, fast pages and structured data remain prerequisites. Content that cannot be fetched cleanly cannot be understood. Our technical SEO audit work covers this foundation before any AEO/GEO layering begins.\n\n## Measure visibility, not vanity\nTrack branded query growth, question-led impressions and the presence of your brand in AI answers for a defined set of target questions. Directional trend data beats anecdote.",
+      "demo_key": "post:aeo-geo-preparing-content-for-ai-search",
+      "category_slug": "seo-ai-search",
+      "verification": "source_editorial"
+    },
+    {
+      "slug": "shopify-vs-woocommerce-commerce-architecture",
+      "title": "Shopify vs WooCommerce: Choosing the Right Commerce Architecture",
+      "excerpt": "Platform selection shapes your total cost of ownership for years. A decision framework based on catalogue complexity, team capability and integration needs.",
+      "category": "E-commerce",
+      "author": "Websoftrix Commerce Team",
+      "readMinutes": 9,
+      "metaTitle": "Shopify vs WooCommerce: Commerce Platform Decision Framework | Websoftrix",
+      "metaDescription": "Compare Shopify and WooCommerce on cost, flexibility, integrations and team workflow to choose the right e-commerce architecture.",
+      "publishedAt": "2026-10-22",
+      "body": "There is no universally \"better\" e-commerce platform — only a better fit for your catalogue, your team and your roadmap. Here is the framework we use during discovery before recommending either direction.\n\n## Start with catalogue complexity\nIf your catalogue is straightforward with clean variants, Shopify's managed model removes a great deal of operational overhead. If you sell configurable, bundled or heavily structured products with complex pricing logic, WooCommerce's flexibility often wins.\n\n## Factor in your team's editing model\nShopify offers a tightly scoped admin that is hard to break. WooCommerce gives content teams far more freedom — and correspondingly more opportunity to create inconsistency. We solve this with structured Gutenberg blocks and guardrails either way, but the underlying difference matters.\n\n## Be honest about total cost of ownership\nShopify charges platform fees and app subscriptions. WooCommerce has lower recurring platform cost but higher hosting, maintenance and development responsibility. Model three years, not launch month.\n\n## Map your integration surface\nList every system the store must talk to: ERP, POS, CRM, fulfilment, marketing automation. Both platforms integrate well via API, but the effort differs significantly by system. This is usually the deciding factor for wholesalers and multi-location retailers.\n\n## Do not forget migration risk\nWhichever direction you choose, protect your organic equity. A proper redirect matrix, preserved metadata and inventory-aware indexing are non-negotiable. Our e-commerce SEO service handles migration SEO explicitly to avoid the classic post-launch traffic cliff.",
+      "demo_key": "post:shopify-vs-woocommerce-commerce-architecture",
+      "category_slug": "e-commerce",
+      "verification": "source_editorial"
+    },
+    {
+      "slug": "paid-media-funnel-optimization-framework",
+      "title": "A Practical Framework for Full-Funnel Paid Media Optimization",
+      "excerpt": "Google Ads and Meta campaigns fail for structural reasons more often than creative reasons. A framework for diagnosing where your funnel actually leaks.",
+      "category": "Digital Marketing",
+      "author": "Websoftrix Performance Team",
+      "readMinutes": 6,
+      "metaTitle": "Full-Funnel Paid Media Optimization Framework | Websoftrix",
+      "metaDescription": "Diagnose paid media funnel leaks across tracking, landing pages, offer quality and lead routing with this practical framework.",
+      "publishedAt": "2026-10-08",
+      "body": "When paid campaigns underperform, the instinct is to rewrite ad copy. In our experience the leak is usually structural: broken tracking, mismatched landing pages, or an offer that does not justify the click.\n\n## Verify measurement before anything else\nIf conversion tracking is incomplete, every optimisation decision afterwards is guesswork. Confirm enhanced conversions, offline import where relevant, and that your CRM records source attribution accurately.\n\n## Audit message match\nOpen your ads and the pages they point to side by side. If the promise in the ad is not visibly answered in the headline, you are paying for clicks that were never going to convert. Dedicated landing pages built around a single outcome routinely outperform homepages by a wide margin.\n\n## Separate prospecting from capture\nRetargeting audiences that include converters inflate performance and starve prospecting. Structure campaigns so each layer has a distinct job, budget and success metric.\n\n## Optimise for qualified outcomes, not form fills\nCost per lead is easy to game. Agree a lead-quality definition with sales, feed acceptances back into the ad platform, and optimise against cost per qualified opportunity instead.\n\n## Keep a testing cadence\nRun structured experiments with enough volume to be meaningful, document learnings, and stop losers early. Consistency beats occasional large swings.",
+      "demo_key": "post:paid-media-funnel-optimization-framework",
+      "category_slug": "digital-marketing",
+      "verification": "source_editorial"
+    },
+    {
+      "slug": "wordpress-security-hardening-essentials",
+      "title": "WordPress Security Hardening: What Actually Reduces Risk",
+      "excerpt": "Most WordPress compromises are preventable. The hardening measures that matter, how verified cleanup works, and why monitoring is non-negotiable.",
+      "category": "Security & Ops",
+      "author": "Websoftrix Security Team",
+      "readMinutes": 7,
+      "metaTitle": "WordPress Security Hardening Essentials | Websoftrix",
+      "metaDescription": "Practical WordPress hardening: authentication, permissions, backups, malware cleanup verification and continuous monitoring.",
+      "publishedAt": "2026-09-19",
+      "body": "WordPress remains the most targeted CMS on the web, largely because of its scale rather than its core. The overwhelming majority of compromises exploit outdated plugins, weak credentials or misconfigured hosting — not the platform itself.\n\n## Reduce the attack surface first\nDelete unused themes and plugins rather than deactivating them. Every installed component is code you must keep patched. Fewer components means fewer update cycles and fewer compatibility surprises.\n\n## Harden authentication and privileges\nEnforce strong passwords and two-factor authentication for all administrative accounts, remove unused user accounts, and apply least-privilege roles so editors cannot update plugins.\n\n## Get permissions and transport right\nCorrect file ownership and permissions prevent privilege escalation. HTTPS with HSTS enforced protects sessions; a Content Security Policy reduces the impact of injected content.\n\n## Backups only count if they restore\nAutomated off-site backups are table stakes, but untested backups are a false sense of security. Schedule restore drills and verify integrity.\n\n## Cleanups must be verified, not assumed\nRemoving visible symptoms is not remediation. A proper investigation identifies the entry point, removes persistence mechanisms and backdoors, rotates every credential, and confirms clean status with independent rescans before the site returns to service.\n\n## Monitor continuously\nFile-change detection, uptime alerting and monthly reviews catch problems while they are still small. Our maintenance plans include exactly this layer of protection.",
+      "demo_key": "post:wordpress-security-hardening-essentials",
+      "category_slug": "security-ops",
+      "verification": "source_editorial"
+    },
+    {
+      "slug": "conversion-focused-website-copy-framework",
+      "title": "Writing Website Copy That Converts: A Research-First Framework",
+      "excerpt": "Voice-of-customer research beats clever writing. A framework for building service pages from the language your buyers already use.",
+      "category": "Digital Marketing",
+      "author": "Websoftrix Content Team",
+      "readMinutes": 6,
+      "metaTitle": "Conversion-Focused Website Copy Framework | Websoftrix",
+      "metaDescription": "A research-first framework for writing website and service page copy that converts, using voice-of-customer evidence.",
+      "publishedAt": "2026-09-02",
+      "body": "Most underperforming website copy is not badly written — it is written from the wrong starting point. Companies describe what they do instead of answering what the buyer is trying to decide.\n\n## Mine voice of customer first\nSales call transcripts, support tickets, review sites and competitor pages are rich sources of buyer language. Look for the specific phrases people use to describe their problem and the outcome they want. Those phrases become your headlines.\n\n## Lead with the decision, not the description\nA visitor arriving on a service page is asking three questions in order: is this for someone like me, does it solve my specific problem, and can I trust them? Answer those in that order before adding anything else.\n\n## Structure pages around objections\nEvery service has a predictable set of hesitations: cost, timeline, disruption, credibility. Address each explicitly rather than hoping the visitor will ask.\n\n## Make proof specific\nNumbers beat adjectives. A specific outcome with a timeframe and a named client role carries far more weight than a claim of being \"results-driven\".\n\n## Keep accessibility and SEO in view\nHeading hierarchy, descriptive link text and meaningful alt text serve both screen reader users and search engines. Clear, structured writing is not a trade-off against conversion — it is the same work done well.",
+      "demo_key": "post:conversion-focused-website-copy-framework",
+      "category_slug": "digital-marketing",
+      "verification": "source_editorial"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Websoftrix didn't just redesign our website — they changed how clients perceive us. We now win work we previously lost at the shortlist stage.",
+      "name": "Sarah Mitchell",
+      "role": "Managing Director, Consultancy",
+      "serviceTag": "Custom Website Design",
+      "featured": true,
+      "demo_key": "testimonial:1",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "quote": "For the first time, our marketing team updates the site without filing tickets. And it loads instantly. Websoftrix built WordPress the way it should be built.",
+      "name": "David Okafor",
+      "role": "Head of Marketing, SaaS",
+      "serviceTag": "WordPress Development",
+      "featured": true,
+      "demo_key": "testimonial:2",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "quote": "Websoftrix treats SEO like a revenue channel, not a reporting exercise. Every month we see exactly what organic search delivered in pipeline.",
+      "name": "James Whitfield",
+      "role": "Marketing Director, B2B Services",
+      "serviceTag": "Comprehensive SEO",
+      "featured": true,
+      "demo_key": "testimonial:3",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "quote": "The landing pages paid for themselves in the first week. Same ad spend, four times the leads — and we can finally see what each campaign returns.",
+      "name": "Marcus Lee",
+      "role": "Growth Manager, Services Firm",
+      "serviceTag": "Landing Page Design",
+      "featured": true,
+      "demo_key": "testimonial:4",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "quote": "Websoftrix found leaks we didn't know existed. The testing programme paid for itself within the first month of running.",
+      "name": "Lucy Hart",
+      "role": "Founder, Homeware Store",
+      "serviceTag": "E-commerce CRO",
+      "featured": false,
+      "demo_key": "testimonial:5",
+      "verification": "source_demo_unverified"
+    },
+    {
+      "quote": "Websoftrix found the entry point two previous cleanups missed. They explained everything clearly and verified the site was truly clean before relaunch.",
+      "name": "Hannah Wright",
+      "role": "Owner, E-commerce Store",
+      "serviceTag": "WordPress Security",
+      "featured": false,
+      "demo_key": "testimonial:6",
+      "verification": "source_demo_unverified"
+    }
+  ],
+  "settings": {
+    "hero_heading": "Custom websites, commerce and search — engineered as one system.",
+    "hero_description": "From bespoke WordPress and headless platforms to Shopify, WooCommerce, technical SEO and AEO/GEO — one accountable team for your entire digital footprint.",
+    "contact_email": "hello@websoftrix.com",
+    "show_unverified_demo": true
+  }
+}
