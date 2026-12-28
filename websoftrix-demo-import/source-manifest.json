@@ -1,0 +1,36 @@
+{
+  "source_zip": "websoftrix website.zip",
+  "source_file_count": 58,
+  "source_routes": [
+    "/",
+    "/about",
+    "/services",
+    "/services/{category}",
+    "/services/{category}/{service}",
+    "/work",
+    "/insights",
+    "/insights/{slug}",
+    "/contact",
+    "/lab",
+    "/architect",
+    "/admin"
+  ],
+  "api_routes": 15,
+  "counts": {
+    "categories": 10,
+    "services": 26,
+    "projects": 6,
+    "posts": 6,
+    "testimonials": 6,
+    "pages": 7
+  },
+  "capabilities": 110,
+  "known_source_gaps": [
+    "No public/ directory or local project screenshots were supplied.",
+    "Four project image paths referenced by the source do not exist in the ZIP.",
+    "The hero video is hosted on a third-party domain and is not bundled.",
+    "Remote Pexels images are not treated as imported media.",
+    "Source case studies and testimonials contain unverified claims.",
+    "The source says 120+ capabilities, but its data contains 110."
+  ]
+}

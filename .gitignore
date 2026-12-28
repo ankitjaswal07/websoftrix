@@ -1,0 +1,7 @@
+# Local source audit and validation runtime
+.build/
+.source-audit/
+
+# Local asset-generation helpers and generated deliverable
+build/
+websoftrix-wordpress.zip
